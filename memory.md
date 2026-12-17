@@ -18,6 +18,7 @@ Từ hoặc cách dịch người dùng skill đã chọn. Luôn dùng đúng nh
 
 Cách viết người dùng skill muốn, rút ra từ những lần sửa.
 
+- [17/12/2026] Tiêu đề và nhãn phải nêu đối tượng, không dùng động từ trơ trọi. Ví dụ: "Giai đoạn 1: chuẩn bị" → "Giai đoạn 1: chuẩn bị dữ liệu và mẫu báo cáo". Soát cả chữ có sẵn trong bản gốc, và soát toàn bộ văn bản chứ không chỉ chỗ đã sửa. Áp dụng: mọi văn bản. Đã thành một phần của quy tắc bắt buộc 4 và 5.
 - [17/12/2026] Không kết câu bằng từ mơ hồ. Ví dụ: "cập nhật sau đó" → "cập nhật sau mỗi đợt kiểm thử". Áp dụng: mọi văn bản. Đã thành quy tắc bắt buộc 5.
 - [17/12/2026] Danh từ nhắc lại phải nói rõ là thứ nào và đi tự nhiên với động từ. Ví dụ: "như các ảnh chụp cho thấy" → "như ảnh chụp màn hình ở hình 5 cho thấy". Áp dụng: mọi văn bản. Đã thành một phần của quy tắc bắt buộc 4.
 - [17/12/2026] Giữ mọi tham chiếu và quan hệ giữa các phần. Ví dụ: "Figure 4 uses the error rates from Table 2" → không viết "dùng cùng số liệu"; viết "dùng tỷ lệ lỗi trong bảng 2". Dữ kiện đứng trên quy tắc không lặp từ. Áp dụng: mọi văn bản. Đã thành quy tắc bắt buộc 4.

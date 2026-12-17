@@ -20,7 +20,7 @@ Five rules apply to every piece of writing the skill produces. They override all
 1. **Every English term gets its Vietnamese meaning in brackets, every time it appears:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`. If a common Vietnamese word exists, the skill uses that instead. Names (Figma, VNPAY) and everyday abbreviations (QR, OTP, UX, UI) are exempt. Interface text uses Vietnamese only, because brackets would clutter the screen.
 2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing. One exception: when a verb must name the noun it acts on (*bỏ luồng*, not just *bỏ*), that noun may repeat once. Only one sentence per paragraph may use this exception, and the rest of that paragraph follows the strict rule. On slides, each slide counts as a paragraph.
 3. **Pacing (nhấn nhá):** short sentences, with commas and full stops placed to guide the eye. The skill also checks every point where two words meet, because Vietnamese compounds so freely that neighbouring words can form an unintended meaning.
-4. **A final check before any output.** After writing, the skill rereads its draft as a checker, not as the writer, and works through these steps in order:
+4. **A final check before any output.** After writing, the skill rereads its whole draft as a checker, not as the writer, including text kept unchanged from the original, and works through these steps in order:
    - **All facts are there.** It lists every fact in the source, including each relationship and cross-reference (*figure 4 uses the error rates from table 2*), and finds each one in the output. Multi-word terms such as *onboarding flow* must survive whole.
    - **Every fact is stated correctly.** A specific reference stays specific: *table 2* never becomes a vague *the same data*. A noun that points back says which one (*ảnh chụp màn hình ở hình 5*, not *các ảnh chụp*). Pronouns point to exactly one thing, and nothing is added or widened.
    - **No redundant words.** Each two-word phrase is tested: drop one word, is any meaning lost? If not, it goes (*copy* is *nội dung*, never *nội dung chữ*).
@@ -29,9 +29,11 @@ Five rules apply to every piece of writing the skill produces. They override all
    - **Rules 1, 2, 3 and 5 and the memory file**, checked again, including the last word of every sentence.
    - **Back-translation.** The skill translates its output back into the source language, word for word, and lines it up with the original to catch anything **extra** (*nội dung chữ* comes back as "text content"), **missing** (*dùng cùng số liệu* comes back as "uses the same data", losing "table 2") or **shifted** (*để ít ai bỏ dở hơn* comes back as "so fewer people quit", the wrong register for "reduce drop-off").
 
-   For long texts, it hands this check to a separate agent that hasn't seen the drafting, when that tool is available.
+   For long texts, it hands the whole output to a separate agent that hasn't seen the drafting, when that tool is available.
 
-5. **No vague endings.** Every sentence ends on something concrete, a noun, figure, action or result, never on *đó*, *này*, *kể trên*, *sau đó* or a verb missing its object. *Cập nhật sau đó* becomes *cập nhật sau mỗi đợt kiểm thử*. The only exception is *như sau:* right before a list.
+Before editing anything, the skill also reads the whole text once and marks every unclear heading and label. Wording in the original isn't assumed to be right: the original is the source of facts, not the standard for style.
+
+5. **No vague endings or headings.** Every sentence ends on something concrete, a noun, figure, action or result, never on *đó*, *này*, *kể trên*, *sau đó* or a verb missing its object. Headings and labels follow the same rule: never a bare verb such as *chuẩn bị* or *xử lý*; *Giai đoạn 1: chuẩn bị* becomes *Giai đoạn 1: chuẩn bị dữ liệu và mẫu báo cáo*. *Cập nhật sau đó* becomes *cập nhật sau mỗi đợt kiểm thử*. The only exception is *như sau:* right before a list.
 
 When rules conflict, facts come first, then readability, then no repetition, then style. The skill will repeat a word rather than lose or blur a fact, and notes where it did so.
 
