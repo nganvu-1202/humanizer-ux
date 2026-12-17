@@ -36,6 +36,6 @@ Mục đã được người dùng skill đồng ý chuyển vào `SKILL.md`. Ch
 
 - [17/12/2026] Từ tiếng Anh luôn có từ tiếng Việt trong ngoặc, ở mọi lần xuất hiện.
 - [17/12/2026] Không lặp từ trong cùng câu hoặc ở câu liền kề.
-- [17/12/2026] Không lặp từ: ngoại lệ cho danh từ chịu tác động của hành động, lặp tối đa một lần, chỉ một câu trong cả văn bản.
+- [17/12/2026] Không lặp từ: ngoại lệ cho danh từ chịu tác động của hành động, lặp tối đa một lần, chỉ một câu trong mỗi đoạn văn.
 - [17/12/2026] Nhấn nhá: ngắt câu bằng dấu câu, tránh hai từ đứng cạnh ghép thành nghĩa khác.
 - [17/12/2026] Soát chữ lần cuối trước khi trả kết quả: đối chiếu từng cụm với bản gốc, không để rơi chữ.
