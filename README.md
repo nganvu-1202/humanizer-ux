@@ -92,8 +92,6 @@ It adds two entries to `memory.md` and uses them from then on:
 - [17/12/2026] Không làm rơi chữ của bản gốc khi dịch, nhất là thuật ngữ nhiều chữ. …
 ```
 
-This correction is also what led to hard rule 4, the final wording check.
-
 ## Installation
 
 The skill is a folder that Claude Code and the Claude desktop app load from your skills directory.
@@ -108,7 +106,7 @@ Start a new Claude session. The skill loads on its own when you ask for Vietname
 
 | File | What it holds |
 |---|---|
-| `SKILL.md` | The instructions: modes, steps, the five hard rules, the learning loop |
+| `SKILL.md` | The instructions: modes, steps, the built-in rules, the learning loop |
 | `memory.md` | What the skill has learned from corrections |
 | `references/components.md` | Writing each interface element, with examples |
 | `references/banking.md` | Money, fees, OTP, security wording and transaction states |
