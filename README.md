@@ -7,6 +7,8 @@ It covers two kinds of writing:
 - **Interface text (microcopy):** buttons, error messages, empty states, confirmation dialogs, form labels and hints, OTP screens, push notifications. It has extra guidance for banking and e-wallet apps, where clear wording is a matter of trust.
 - **Everything else a designer writes:** slides, case studies, portfolio descriptions, research reports, work emails and messages, social posts, and English-to-Vietnamese translation.
 
+Its default style is **formal, yet easy to understand and concise**: standard business vocabulary, no colloquial constructions, no padding. It names who and what instead of hinting (*giảm thiểu số lượng khách hàng bỏ dở giữa chừng*, not *để ít ai bỏ dở hơn*). You can ask for a different tone at any time.
+
 It speaks the language of UX/UI work. It knows which terms Vietnamese designers say in Vietnamese (*thiết kế*, *trải nghiệm người dùng*, *nghiên cứu người dùng*) and which they keep in English (*user flow*, *wireframe*, *prototype*, *pipeline*).
 
 Created by **Vũ Thái Ngân**.
@@ -40,7 +42,7 @@ It does not save one-off requests, content changes (new facts, names, numbers) o
 |---|---|---|---|
 | Nút chính | Xác nhận | Chuyển 2.000.000 đ | Nút nói đúng kết quả, kèm số tiền |
 | Lỗi số dư | Giao dịch thất bại | Số dư không đủ. Nạp thêm tiền hoặc nhập số nhỏ hơn. | Nói lý do và cách gỡ |
-| Lỗi kết nối | Lỗi hệ thống (E503) | Chưa kết nối được tới ngân hàng. Tiền chưa bị trừ, bạn thử lại sau ít phút nhé. | Trấn an về tiền trước tiên |
+| Lỗi kết nối | Lỗi hệ thống (E503) | Chưa kết nối được tới ngân hàng. Tiền chưa bị trừ. Vui lòng thử lại sau ít phút. | Trấn an về tiền trước tiên |
 | Ô nội dung | Nhập nội dung | Nhãn: `Nội dung chuyển tiền` · Gợi ý: `Tối đa 140 ký tự` | Nhãn không biến mất khi gõ; nói trước giới hạn |
 | Hộp thoại | Bạn có chắc chắn? · Có / Không | Hủy lệnh chuyển tiền đang soạn? · Tiếp tục soạn / Hủy lệnh | Hai nút gọi đúng tên hai lựa chọn |
 
@@ -50,10 +52,10 @@ It does not save one-off requests, content changes (new facts, names, numbers) o
 
 **Request:** *Dịch sang tiếng Việt: "We redesigned the onboarding flow to reduce drop-off. Early usability tests show users complete sign-up 40% faster."*
 
-> Chúng tôi đã thiết kế lại luồng onboarding (hướng dẫn ban đầu) để ít ai bỏ dở giữa chừng hơn. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
+> Chúng tôi đã thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ dở giữa chừng. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
 
 - Every phrase of the source is accounted for. "Onboarding flow" keeps both words: *luồng onboarding*, not just *onboarding*.
-- "Drop-off" is translated by meaning, *bỏ dở giữa chừng*, not word by word.
+- "Reduce drop-off" is translated by meaning, in a formal register that names who and what: *giảm thiểu số lượng khách hàng bỏ dở giữa chừng*.
 - The figure "40%" is kept exactly.
 
 ### Making stiff Vietnamese sound natural

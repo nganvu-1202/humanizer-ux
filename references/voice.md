@@ -1,5 +1,20 @@
 # Giọng và cách xưng hô
 
+## Văn phong mặc định: trang trọng, dễ hiểu, xúc tích
+
+Khi người dùng skill không chỉ định giọng, mọi bản dịch, tài liệu, báo cáo, slide, case study và email công việc viết theo văn phong này. Tin nhắn thân mật và chữ trên giao diện thì theo giọng sẵn có của người viết hoặc của sản phẩm.
+
+- **Trang trọng:** dùng từ chuẩn mực của văn bản công việc. Không dùng khẩu ngữ và cấu trúc văn nói: `ít ai… hơn`, `cứ`, `mấy cái`, `nhé`, `nha`, `đỡ phải`.
+- **Dễ hiểu:** từ Hán Việt chỉ dùng khi chính xác và quen thuộc với người đọc (`giảm thiểu`, `hoàn tất`, `đánh giá`). Không chồng hai ba từ Hán Việt cùng nghĩa (`tiến hành thực hiện`).
+- **Xúc tích:** mỗi chữ phải mang thông tin. Bỏ lời dẫn, câu dựng đà, câu tóm lại.
+- **Nêu rõ đối tượng và con số:** viết `giảm thiểu số lượng khách hàng bỏ dở giữa chừng`, không viết `để ít ai bỏ dở hơn`. Câu trang trọng gọi đúng tên ai, cái gì, bao nhiêu.
+
+| Quá suồng sã | Quá rườm rà | Trang trọng, dễ hiểu, xúc tích |
+|---|---|---|
+| để ít ai bỏ dở giữa chừng hơn | nhằm mục đích hạn chế tối đa tình trạng khách hàng không hoàn thành quy trình | để giảm thiểu số lượng khách hàng bỏ dở giữa chừng |
+| làm cho dễ xài hơn | tiến hành cải thiện khả năng sử dụng một cách toàn diện | cải thiện khả năng sử dụng |
+| người ta hay bấm nhầm | phát sinh tình trạng người dùng thao tác không chính xác | người dùng thường bấm nhầm |
+
 ## Xưng hô
 
 - Theo cách sản phẩm đang dùng. App ngân hàng thường gọi người dùng là `Quý khách`; ví điện tử và app trẻ thường dùng `bạn`. Không tự đổi.

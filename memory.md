@@ -10,12 +10,14 @@ Từ hoặc cách dịch người dùng skill đã chọn. Luôn dùng đúng nh
 
 | Thay vì | Dùng | Ngữ cảnh | Ngày |
 |---|---|---|---|
+| để ít ai bỏ dở giữa chừng hơn (dịch "to reduce drop-off") | để giảm thiểu số lượng khách hàng bỏ dở giữa chừng | mọi văn bản | 17/12/2026 |
 | onboarding (khi bản gốc là `onboarding flow`) | luồng onboarding (hướng dẫn ban đầu) | mọi văn bản | 17/12/2026 |
 
 ## Quy tắc học được
 
 Cách viết người dùng skill muốn, rút ra từ những lần sửa.
 
+- [17/12/2026] Văn phong mặc định: trang trọng nhưng dễ hiểu và xúc tích. Nêu rõ đối tượng và đại lượng thay vì cấu trúc khẩu ngữ. Ví dụ: "để ít ai bỏ dở giữa chừng hơn" → "để giảm thiểu số lượng khách hàng bỏ dở giữa chừng". Áp dụng: dịch, tài liệu, slide, email công việc.
 - [17/12/2026] Không làm rơi chữ của bản gốc khi dịch, nhất là thuật ngữ nhiều chữ. Ví dụ: "We redesigned the onboarding flow" → "thiết kế lại onboarding" là thiếu; đúng: "thiết kế lại luồng onboarding (hướng dẫn ban đầu)". Áp dụng: mọi bản dịch. Đã thành quy tắc bắt buộc 4.
 
 <!-- Mẫu: - [17/12/2026] Quy tắc ngắn. Ví dụ: "bản cũ" → "bản đã sửa". Áp dụng: mọi văn bản / slide / giao diện. -->
@@ -23,6 +25,8 @@ Cách viết người dùng skill muốn, rút ra từ những lần sửa.
 ## Tránh
 
 Những gì người dùng skill đã gạch bỏ hoặc nói không muốn thấy.
+
+- [17/12/2026] Không dùng cấu trúc khẩu ngữ trong văn bản công việc: `ít ai… hơn`, `nhé`, `cứ`. Lý do: nghe suồng sã, thiếu trang trọng.
 
 <!-- Mẫu: - [17/12/2026] Không dùng "…". Lý do: … -->
 

@@ -34,6 +34,8 @@ Xác định văn bản thuộc loại nào, rồi đọc đúng tài liệu cho
 
 Với mọi loại, xem thêm [giọng và cách xưng hô](references/voice.md).
 
+**Văn phong mặc định là trang trọng, dễ hiểu, xúc tích**, cho mọi bản dịch, tài liệu, báo cáo, slide, case study và email công việc, trừ khi người dùng skill chọn giọng khác. Không dùng khẩu ngữ như `ít ai… hơn`, `nhé`, `cứ`; không chồng từ Hán Việt. Chi tiết và ví dụ trong [giọng và cách xưng hô](references/voice.md).
+
 ## Cách làm
 
 0. **Đọc [memory.md](memory.md).**
