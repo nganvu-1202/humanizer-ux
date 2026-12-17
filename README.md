@@ -57,7 +57,6 @@ It does not save one-off requests, content changes (new facts, names, numbers) o
 
 | Vị trí | Hiện tại | Đề xuất | Lý do |
 |---|---|---|---|
-| Nút chính | Xác nhận | Chuyển 2.000.000 đ | Nút nói đúng kết quả, kèm số tiền |
 | Lỗi số dư | Giao dịch thất bại | Số dư không đủ. Nạp thêm tiền hoặc nhập số nhỏ hơn. | Nói lý do và cách gỡ |
 | Lỗi kết nối | Lỗi hệ thống (E503) | Chưa kết nối được tới ngân hàng. Tiền chưa bị trừ. Vui lòng thử lại sau ít phút. | Trấn an về tiền trước tiên |
 | Ô nội dung | Nhập nội dung | Nhãn: `Nội dung chuyển tiền` · Gợi ý: `Tối đa 140 ký tự` | Nhãn không biến mất khi gõ; nói trước giới hạn |
