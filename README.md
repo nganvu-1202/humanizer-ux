@@ -142,3 +142,7 @@ Start a new Claude session. The skill loads on its own when you ask for Vietname
 - Add facts, figures or feelings the original doesn't have.
 - Judge whether a text was written by AI, or try to get past AI detectors.
 - Change legal or regulatory wording; it only comments on it.
+
+## License
+
+MIT, © 2026 Vũ Thái Ngân. You may use, change and share this skill, including commercially, as long as you keep the copyright notice. See [LICENSE](LICENSE).
