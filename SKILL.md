@@ -15,7 +15,7 @@ Viết tiếng Việt như một người làm UX giỏi viết: rõ, cụ thể
 
 **Trước khi làm bất cứ việc gì khác, đọc [memory.md](memory.md).** File này ghi những gì người dùng skill đã sửa ở các lần trước: từ ngữ ưa dùng, quy tắc học được, những gì cần tránh. Áp dụng tất cả vào bản viết lần này.
 
-- Bộ nhớ đi trước các hướng dẫn trong `references/`. Chỉ ba quy tắc bắt buộc đứng trên nó.
+- Bộ nhớ đi trước các hướng dẫn trong `references/`. Chỉ bốn quy tắc bắt buộc đứng trên nó.
 - Nếu bộ nhớ đã trả lời được câu hỏi (ví dụ đã có cách dịch một thuật ngữ), dùng luôn, không cần mở tài liệu tra cứu cho điểm đó. Như vậy đỡ tốn token (lượt xử lý).
 - Bộ nhớ trống thì làm theo hướng dẫn chung như bình thường.
 
@@ -46,16 +46,16 @@ Với mọi loại, xem thêm [giọng và cách xưng hô](references/voice.md)
    - Ý chính lên đầu: câu trả lời, kết luận hoặc việc cần làm.
    - Viết bằng động từ, không bằng chuỗi danh từ: `chúng tôi phỏng vấn 12 người dùng`, không `việc thực hiện phỏng vấn đối với 12 người dùng`.
    - Cụ thể thay cho chung chung: một con số, một ví dụ, một tên màn hình, thay cho `nhiều`, `đáng kể`, `tối ưu`.
-   - Thuật ngữ chuyên môn theo [thuật ngữ UX/UI](references/ux-terms.md), và luôn theo ba **quy tắc bắt buộc** bên dưới.
+   - Thuật ngữ chuyên môn theo [thuật ngữ UX/UI](references/ux-terms.md), và luôn theo bốn **quy tắc bắt buộc** bên dưới.
    - Câu nào đã ổn thì để yên.
 
-4. **Đọc lại như người nhận.** Rà theo ba [quy tắc bắt buộc](#quy-tắc-bắt-buộc). Đọc thành tiếng trong đầu: người Việt có nói câu này không? Có câu nào phải đọc hai lần mới hiểu? Có câu nào bỏ đi mà không mất gì?
+4. **Đọc lại như người nhận.** Rà theo bốn [quy tắc bắt buộc](#quy-tắc-bắt-buộc). Đọc thành tiếng trong đầu: người Việt có nói câu này không? Có câu nào phải đọc hai lần mới hiểu? Có câu nào bỏ đi mà không mất gì?
 
 5. **So lại với bước 2.** Từng con số, từng tên, từng chữ `không`, `chưa`. Nếu bản sửa làm đổi nghĩa, quay lại bản gốc hoặc hỏi người viết.
 
 ## Quy tắc bắt buộc
 
-Ba quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và phương án thay thế. Chúng đứng trên các hướng dẫn khác; khi xung đột, làm theo quy tắc.
+Bốn quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và phương án thay thế. Chúng đứng trên các hướng dẫn khác; khi xung đột, làm theo quy tắc.
 
 ### 1. Từ tiếng Anh luôn có từ tiếng Việt trong ngoặc
 
@@ -112,6 +112,22 @@ Cách sửa, theo thứ tự ưu tiên:
 
 Với chữ trên giao diện: nút không có dấu chấm cuối; thông báo từ hai câu trở lên thì mỗi câu kết thúc bằng dấu chấm.
 
+### 4. Soát chữ lần cuối trước khi trả kết quả
+
+**Không trả bản nào khi chưa qua lượt soát này.** Đây là một lượt riêng, làm sau khi đã viết xong, đọc bản cuối với con mắt của người kiểm tra chứ không phải người viết.
+
+**a. Đối chiếu từng cụm với bản gốc, để không rơi chữ.**
+- Chia bản gốc thành từng cụm có nội dung: thuật ngữ, danh từ, động từ, số liệu, điều kiện, phủ định.
+- Với mỗi cụm, chỉ ra nó nằm ở đâu trong bản cuối: đã dịch, đã giữ nguyên, hay cố ý bỏ (và vì sao).
+- **Thuật ngữ nhiều chữ phải còn đủ.** `onboarding flow` không được rút thành `onboarding`; `sign-up form` không được rút thành `đăng ký`. Mất một chữ là mất một phần nghĩa: `luồng onboarding (hướng dẫn ban đầu)` là cả chuỗi màn hình, không chỉ là việc hướng dẫn.
+- Cụm nào không tìm thấy trong bản cuối thì thêm lại, trừ khi cố ý bỏ vì đó là lời dẫn rỗng; khi cố ý bỏ, nói ra trong phần ghi chú.
+
+**b. Chạy lại ba quy tắc trên.** Từ tiếng Anh nào thiếu ngoặc; từ nào lặp ở hai câu liền nhau; câu nào quá dài hay có hai từ ghép thành nghĩa khác. Sửa một chỗ thì soát lại cả câu đó và hai câu bên cạnh, vì cách sửa có thể tạo lỗi mới.
+
+**c. So lại bộ nhớ.** Bản cuối có dùng đúng các từ trong [memory.md](memory.md) không.
+
+**d. Văn bản dài** (từ khoảng 150 chữ trở lên): nếu có công cụ giao việc cho một agent (trợ lý phụ) khác, giao lượt soát a đến c cho nó, kèm bản gốc và bản cuối, để có một người đọc chưa thấy quá trình viết. Không có công cụ đó thì tự soát, chậm từng câu.
+
 ## Học từ chỉnh sửa
 
 Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để lần sau không phải sửa nữa.
@@ -152,6 +168,7 @@ Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để
 - Không chêm tiếng Anh cho sang. Không để từ tiếng Anh nào thiếu từ tiếng Việt trong ngoặc.
 - Không lặp từ trong cùng câu hoặc ở câu liền kề.
 - Không viết câu dài một hơi, và không để hai từ đứng cạnh nhau tạo ra nghĩa khác.
+- Không trả kết quả khi chưa soát lần cuối, và không để rơi chữ nào của bản gốc.
 - Không thêm emoji, chấm than hay tính từ quảng cáo nếu bản gốc không có.
 - Không đánh giá văn bản có phải do AI viết hay không.
 

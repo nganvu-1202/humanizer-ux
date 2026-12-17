@@ -63,6 +63,7 @@ Dịch ý, không dịch chữ. Đọc cả câu tiếng Anh, hiểu người vi
 - Bỏ bị động của tiếng Anh khi tiếng Việt không cần: `The flow was tested with 10 users` → `Chúng tôi thử luồng này với 10 người dùng`.
 - Đảo trật tự cho đúng kiểu Việt: thông tin chính lên trước, phần bổ nghĩa dài tách ra câu sau.
 - Cặp tính từ đối nhau của tiếng Anh (`simple yet powerful`) thường hợp với cấu trúc `… mà …` của tiếng Việt: `đơn giản mà hiệu quả`.
+- Không làm rơi chữ: mỗi cụm trong bản gốc phải có chỗ trong bản dịch. Cụm thuật ngữ nhiều chữ giữ đủ (`onboarding flow` → `luồng onboarding (hướng dẫn ban đầu)`, không phải chỉ `onboarding`). Xem quy tắc 4 trong `SKILL.md`.
 - Thuật ngữ nghề: theo [thuật ngữ UX/UI](ux-terms.md). Có từ Việt quen thì dùng từ Việt; giữ từ tiếng Anh thì luôn kèm từ Việt trong ngoặc: `wireframe (khung bố cục)`.
 - Lỗi gõ trong bản gốc: đoán theo ý và nói đã đoán thế nào nếu có thể hiểu hai cách.
 - Đưa một bản chính và, khi giọng còn để ngỏ, một bản trang trọng hơn hoặc bay bổng hơn, ghi khi nào dùng.

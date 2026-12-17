@@ -13,11 +13,12 @@ Created by **Vũ Thái Ngân**.
 
 ## Hard rules
 
-Three rules apply to every piece of writing the skill produces. They override all its other guidance.
+Four rules apply to every piece of writing the skill produces. They override all its other guidance.
 
 1. **Every English term gets its Vietnamese meaning in brackets, every time it appears:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`. If a common Vietnamese word exists, the skill uses that instead. Names (Figma, VNPAY) and everyday abbreviations (QR, OTP, UX, UI) are exempt. Interface text uses Vietnamese only, because brackets would clutter the screen.
 2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing.
 3. **Pacing (nhấn nhá):** short sentences, with commas and full stops placed to guide the eye. The skill also checks every point where two words meet, because Vietnamese compounds so freely that neighbouring words can form an unintended meaning.
+4. **A final wording check before any output.** After writing, the skill rereads its draft as a checker, not as the writer. It matches every phrase of the source to a place in the output, so nothing gets dropped; multi-word terms such as *onboarding flow* must survive whole. It then reruns rules 1 to 3 and checks the memory file. For long texts, it hands this check to a separate agent that hasn't seen the drafting, when that tool is available.
 
 ## It learns from your corrections
 
@@ -49,9 +50,10 @@ It does not save one-off requests, content changes (new facts, names, numbers) o
 
 **Request:** *Dịch sang tiếng Việt: "We redesigned the onboarding flow to reduce drop-off. Early usability tests show users complete sign-up 40% faster."*
 
-> Chúng tôi đã thiết kế lại onboarding (hướng dẫn ban đầu) để ít ai bỏ dở giữa chừng hơn. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
+> Chúng tôi đã thiết kế lại luồng onboarding (hướng dẫn ban đầu) để ít ai bỏ dở giữa chừng hơn. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
 
-- "Onboarding flow" and "drop-off" are not translated word by word. The sentence says what they mean.
+- Every phrase of the source is accounted for. "Onboarding flow" keeps both words: *luồng onboarding*, not just *onboarding*.
+- "Drop-off" is translated by meaning, *bỏ dở giữa chừng*, not word by word.
 - The figure "40%" is kept exactly.
 
 ### Making stiff Vietnamese sound natural
@@ -80,19 +82,18 @@ Someone who reads only the slide titles should still follow the story.
 
 ### Learning from a correction
 
-The skill wrote `usability testing (kiểm thử khả năng sử dụng)`. You reply:
+An earlier draft of the translation above read *"thiết kế lại onboarding"*, dropping the word "flow". When this is pointed out, the skill fixes the text and ends with:
 
-> *Dùng "kiểm thử độ dễ dùng" thôi, nghe đời hơn.*
+> Đã ghi nhớ: `onboarding flow` → `luồng onboarding (hướng dẫn ban đầu)`; khi dịch không làm rơi chữ nào của bản gốc.
 
-The skill rewrites the text and ends with:
-
-> Đã ghi nhớ: `usability testing` → trong ngoặc dùng `kiểm thử độ dễ dùng`.
-
-It adds this line to `memory.md`, and uses it from then on:
+It adds two entries to `memory.md` and uses them from then on:
 
 ```
-| usability testing (kiểm thử khả năng sử dụng) | usability testing (kiểm thử độ dễ dùng) | mọi văn bản | 17/12/2026 |
+| onboarding (khi bản gốc là `onboarding flow`) | luồng onboarding (hướng dẫn ban đầu) | mọi văn bản | 17/12/2026 |
+- [17/12/2026] Không làm rơi chữ của bản gốc khi dịch, nhất là thuật ngữ nhiều chữ. …
 ```
+
+This correction is also what led to hard rule 4, the final wording check.
 
 ## Installation
 
@@ -108,8 +109,8 @@ Start a new Claude session. The skill loads on its own when you ask for Vietname
 
 | File | What it holds |
 |---|---|
-| `SKILL.md` | The instructions: modes, steps, the three hard rules, the learning loop |
-| `memory.md` | What the skill has learned from your corrections (starts empty) |
+| `SKILL.md` | The instructions: modes, steps, the four hard rules, the learning loop |
+| `memory.md` | What the skill has learned from corrections |
 | `references/components.md` | Writing each interface element, with examples |
 | `references/banking.md` | Money, fees, OTP, security wording and transaction states |
 | `references/voice.md` | Forms of address, tone by moment, consistency |
