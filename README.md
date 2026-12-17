@@ -1,0 +1,125 @@
+# humanizer-ux
+
+A Claude skill that writes, edits and translates **Vietnamese** so it sounds like a skilled UX designer wrote it, not a machine or a literal translation.
+
+It covers two kinds of writing:
+
+- **Interface text (microcopy):** buttons, error messages, empty states, confirmation dialogs, form labels and hints, OTP screens, push notifications. It has extra guidance for banking and e-wallet apps, where clear wording is a matter of trust.
+- **Everything else a designer writes:** slides, case studies, portfolio descriptions, research reports, work emails and messages, social posts, and English-to-Vietnamese translation.
+
+It speaks the language of UX/UI work. It knows which terms Vietnamese designers say in Vietnamese (*thiết kế*, *trải nghiệm người dùng*, *nghiên cứu người dùng*) and which they keep in English (*user flow*, *wireframe*, *prototype*, *pipeline*).
+
+Created by **Vũ Thái Ngân**.
+
+## Hard rules
+
+Three rules apply to every piece of writing the skill produces. They override all its other guidance.
+
+1. **Every English term gets its Vietnamese meaning in brackets, every time it appears:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`. If a common Vietnamese word exists, the skill uses that instead. Names (Figma, VNPAY) and everyday abbreviations (QR, OTP, UX, UI) are exempt. Interface text uses Vietnamese only, because brackets would clutter the screen.
+2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing.
+3. **Pacing (nhấn nhá):** short sentences, with commas and full stops placed to guide the eye. The skill also checks every point where two words meet, because Vietnamese compounds so freely that neighbouring words can form an unintended meaning.
+
+## It learns from your corrections
+
+The skill keeps a memory file, `memory.md`, and reads it before every task.
+
+When you correct its output, it compares its version with yours, turns the difference into one reusable rule, and saves it with the date and a short before/after example. It confirms in one line (`Đã ghi nhớ: …`), and you can say *đừng ghi* to undo it. Next time it applies the rule without being asked.
+
+Because the memory settles choices up front (how you translate a term, phrases you dislike), the skill often skips its longer reference guides, which saves tokens.
+
+It does not save one-off requests, content changes (new facts, names, numbers) or private details. Anything that would override a hard rule needs your approval first.
+
+## Example output
+
+### Interface text: a money transfer screen
+
+**Request:** *Soát chữ trên màn hình chuyển tiền này.*
+
+| Vị trí | Hiện tại | Đề xuất | Lý do |
+|---|---|---|---|
+| Nút chính | Xác nhận | Chuyển 2.000.000 đ | Nút nói đúng kết quả, kèm số tiền |
+| Lỗi số dư | Giao dịch thất bại | Số dư không đủ. Nạp thêm tiền hoặc nhập số nhỏ hơn. | Nói lý do và cách gỡ |
+| Lỗi kết nối | Lỗi hệ thống (E503) | Chưa kết nối được tới ngân hàng. Tiền chưa bị trừ, bạn thử lại sau ít phút nhé. | Trấn an về tiền trước tiên |
+| Ô nội dung | Nhập nội dung | Nhãn: `Nội dung chuyển tiền` · Gợi ý: `Tối đa 140 ký tự` | Nhãn không biến mất khi gõ; nói trước giới hạn |
+| Hộp thoại | Bạn có chắc chắn? · Có / Không | Hủy lệnh chuyển tiền đang soạn? · Tiếp tục soạn / Hủy lệnh | Hai nút gọi đúng tên hai lựa chọn |
+
+**Còn hỏi:** giới hạn 140 ký tự là giả định, cần đối chiếu với đặc tả thật.
+
+### Translation: English to Vietnamese
+
+**Request:** *Dịch sang tiếng Việt: "We redesigned the onboarding flow to reduce drop-off. Early usability tests show users complete sign-up 40% faster."*
+
+> Chúng tôi đã thiết kế lại onboarding (hướng dẫn ban đầu) để ít ai bỏ dở giữa chừng hơn. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
+
+- "Onboarding flow" and "drop-off" are not translated word by word. The sentence says what they mean.
+- The figure "40%" is kept exactly.
+
+### Making stiff Vietnamese sound natural
+
+**Request:** *Viết lại cho tự nhiên.*
+
+**Before:**
+> Trong bối cảnh chuyển đổi số đang diễn ra mạnh mẽ, việc tối ưu hóa trải nghiệm người dùng là vô cùng cần thiết. Do đó, chúng tôi đã tiến hành thực hiện việc nghiên cứu nhằm mục đích tìm hiểu các vấn đề mà người dùng gặp phải khi sử dụng tính năng chuyển tiền.
+
+**After:**
+> Chúng tôi nghiên cứu những khó khăn người dùng gặp phải khi chuyển tiền.
+
+- The opening sentence was a warm-up that said nothing, so it was cut.
+- "Tiến hành thực hiện việc nghiên cứu nhằm mục đích tìm hiểu" became a single verb.
+- Nothing was added. The skill does not invent a sample size or a finding the original didn't have.
+
+### Slides: titles that state the finding
+
+**Request:** *Sửa slide này cho rõ.*
+
+| Before | After |
+|---|---|
+| **Key findings** · 7 of 12 interviewees use a separate app to remind them to pay bills | **7/12 người được phỏng vấn dùng ứng dụng khác để nhắc trả hóa đơn** |
+
+Someone who reads only the slide titles should still follow the story.
+
+### Learning from a correction
+
+The skill wrote `usability testing (kiểm thử khả năng sử dụng)`. You reply:
+
+> *Dùng "kiểm thử độ dễ dùng" thôi, nghe đời hơn.*
+
+The skill rewrites the text and ends with:
+
+> Đã ghi nhớ: `usability testing` → trong ngoặc dùng `kiểm thử độ dễ dùng`.
+
+It adds this line to `memory.md`, and uses it from then on:
+
+```
+| usability testing (kiểm thử khả năng sử dụng) | usability testing (kiểm thử độ dễ dùng) | mọi văn bản | 17/12/2026 |
+```
+
+## Installation
+
+The skill is a folder that Claude Code and the Claude desktop app load from your skills directory.
+
+```bash
+git clone https://github.com/<your-account>/humanizer-ux.git ~/.claude/skills/humanizer-ux
+```
+
+Start a new Claude session. The skill loads on its own when you ask for Vietnamese writing, editing, translation or a microcopy review. You can also call it by name: *"dùng humanizer-ux để…"*.
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `SKILL.md` | The instructions: modes, steps, the three hard rules, the learning loop |
+| `memory.md` | What the skill has learned from your corrections (starts empty) |
+| `references/components.md` | Writing each interface element, with examples |
+| `references/banking.md` | Money, fees, OTP, security wording and transaction states |
+| `references/voice.md` | Forms of address, tone by moment, consistency |
+| `references/writing.md` | Everyday writing and English-to-Vietnamese translation |
+| `references/slides.md` | Slides, case studies, short project descriptions |
+| `references/ux-terms.md` | UX/UI vocabulary: what to say in Vietnamese, what to keep in English, and the Vietnamese to put in brackets |
+| `references/review.md` | An 18-point microcopy checklist tied to Nielsen's heuristics and WCAG 2.2 |
+
+## What it will not do
+
+- Add facts, figures or feelings the original doesn't have.
+- Judge whether a text was written by AI, or try to get past AI detectors.
+- Change legal or regulatory wording; it only comments on it.

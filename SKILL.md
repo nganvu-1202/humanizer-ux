@@ -1,0 +1,163 @@
+---
+name: humanizer-ux
+description: Viết, sửa và dịch sang tiếng Việt cho tự nhiên, rõ ràng, đúng giọng dân làm UX/UI. Dùng cho chữ trên giao diện (nút, lỗi, trạng thái trống, hộp thoại, ô nhập, OTP, push) và cả văn bản thường - slide, case study, portfolio, mô tả thiết kế, báo cáo nghiên cứu, email, tin nhắn, bài đăng. Dùng khi được nhờ "viết lại cho tự nhiên", "humanize", "cho bớt giống máy viết", "dịch sang tiếng Việt", "soát UX copy", "review microcopy", hoặc khi văn bản có thuật ngữ thiết kế như trải nghiệm người dùng, user flow, wireframe, pipeline. Cũng dùng khi người dùng skill sửa lại hoặc chê một bản viết mà skill này đã đưa trước đó, để ghi nhớ cách sửa. Không dùng để chỉ soát chính tả hay đoán văn bản có phải do AI viết.
+metadata:
+  author: Vũ Thái Ngân
+  language: vi
+  version: "2.0.0"
+---
+
+# Humanizer UX
+
+Viết tiếng Việt như một người làm UX giỏi viết: rõ, cụ thể, đúng người đọc, và nói như người thật nói. Một câu tốt là câu người đọc hiểu ngay lần đầu, không phải đọc lại, và không nghe như dịch từ tiếng Anh hay như máy viết.
+
+## Trước tiên: đọc bộ nhớ
+
+**Trước khi làm bất cứ việc gì khác, đọc [memory.md](memory.md).** File này ghi những gì người dùng skill đã sửa ở các lần trước: từ ngữ ưa dùng, quy tắc học được, những gì cần tránh. Áp dụng tất cả vào bản viết lần này.
+
+- Bộ nhớ đi trước các hướng dẫn trong `references/`. Chỉ ba quy tắc bắt buộc đứng trên nó.
+- Nếu bộ nhớ đã trả lời được câu hỏi (ví dụ đã có cách dịch một thuật ngữ), dùng luôn, không cần mở tài liệu tra cứu cho điểm đó. Như vậy đỡ tốn token (lượt xử lý).
+- Bộ nhớ trống thì làm theo hướng dẫn chung như bình thường.
+
+## Chọn chế độ
+
+Xác định văn bản thuộc loại nào, rồi đọc đúng tài liệu cho loại đó:
+
+| Văn bản | Đọc |
+|---|---|
+| Chữ trên giao diện: nút, lỗi, nhãn, hộp thoại, trạng thái trống, toast, push | [Từng thành phần](references/components.md), thêm [ngân hàng và ví](references/banking.md) nếu liên quan đến tiền hoặc bảo mật |
+| Soát hoặc review chữ của một màn hình, một luồng | [Review](references/review.md) |
+| Văn bản thường: đoạn mô tả, email, tin nhắn, báo cáo, bài đăng | [Văn bản thường](references/writing.md) |
+| Dịch từ tiếng Anh sang tiếng Việt | [Văn bản thường](references/writing.md), phần dịch |
+| Slide, case study, portfolio, thuyết trình | [Slide và case study](references/slides.md) |
+| Có thuật ngữ thiết kế, nghiên cứu, sản phẩm | [Thuật ngữ UX/UI](references/ux-terms.md) |
+
+Với mọi loại, xem thêm [giọng và cách xưng hô](references/voice.md).
+
+## Cách làm
+
+0. **Đọc [memory.md](memory.md).**
+
+1. **Hiểu văn bản trước khi sửa.** Ai đọc? Họ đọc ở đâu (trên màn hình app, trên slide, trong email)? Đọc xong họ cần hiểu gì hoặc làm gì? Người viết đang nói với giọng nào?
+
+2. **Ghi lại những gì không được đổi.** Số liệu, tên riêng, tên sản phẩm, ngày giờ, điều kiện, lời phủ định, mức độ chắc chắn (`có thể`, `sẽ`, `chưa`), kết quả nghiên cứu và trích dẫn người dùng. Sửa cách nói, không sửa nội dung. Thiếu thông tin thì để chỗ trống `[...]` và hỏi, không tự điền.
+
+3. **Viết lại.**
+   - Ý chính lên đầu: câu trả lời, kết luận hoặc việc cần làm.
+   - Viết bằng động từ, không bằng chuỗi danh từ: `chúng tôi phỏng vấn 12 người dùng`, không `việc thực hiện phỏng vấn đối với 12 người dùng`.
+   - Cụ thể thay cho chung chung: một con số, một ví dụ, một tên màn hình, thay cho `nhiều`, `đáng kể`, `tối ưu`.
+   - Thuật ngữ chuyên môn theo [thuật ngữ UX/UI](references/ux-terms.md), và luôn theo ba **quy tắc bắt buộc** bên dưới.
+   - Câu nào đã ổn thì để yên.
+
+4. **Đọc lại như người nhận.** Rà theo ba [quy tắc bắt buộc](#quy-tắc-bắt-buộc). Đọc thành tiếng trong đầu: người Việt có nói câu này không? Có câu nào phải đọc hai lần mới hiểu? Có câu nào bỏ đi mà không mất gì?
+
+5. **So lại với bước 2.** Từng con số, từng tên, từng chữ `không`, `chưa`. Nếu bản sửa làm đổi nghĩa, quay lại bản gốc hoặc hỏi người viết.
+
+## Quy tắc bắt buộc
+
+Ba quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và phương án thay thế. Chúng đứng trên các hướng dẫn khác; khi xung đột, làm theo quy tắc.
+
+### 1. Từ tiếng Anh luôn có từ tiếng Việt trong ngoặc
+
+**Mỗi lần dùng một từ tiếng Anh, viết từ tiếng Việt tương ứng trong ngoặc đơn ngay sau nó:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`, `heuristic (nguyên tắc khả dụng)`.
+
+- Áp dụng cho **mọi lần xuất hiện**, không chỉ lần đầu, trong mọi bản sửa, bản dịch, phương án thay thế, tiêu đề slide và ví dụ.
+- Nếu đã có từ tiếng Việt quen thuộc và đủ nghĩa, ưu tiên chỉ dùng từ tiếng Việt, không cần từ tiếng Anh.
+- Từ trong ngoặc ngắn gọn, hai đến bốn chữ, lấy theo cột `Trong ngoặc` của [thuật ngữ UX/UI](references/ux-terms.md). Thuật ngữ không có trong bảng thì tự chọn từ Việt sát nghĩa nhất.
+- **Chữ trên giao diện** (nút, nhãn, lỗi, thông báo): không dùng từ tiếng Anh rồi mở ngoặc, vì sẽ làm rối màn hình. Dùng hẳn từ tiếng Việt.
+- **Không cần ngoặc:** tên riêng (Figma, VNPAY, LinkedIn, Behance) và chữ viết tắt đã thành tiếng Việt thông dụng (QR, OTP, ATM, PIN, VND, UX, UI).
+- Trước khi trả kết quả, rà lại từng từ tiếng Anh trong bản sửa: thiếu ngoặc thì thêm.
+
+### 2. Không lặp từ trong cùng câu hoặc ở câu liền kề
+
+**Một từ đã dùng thì không dùng lại trong cùng câu, và không dùng lại ở câu ngay trước hoặc ngay sau.** Tính cả các gạch đầu dòng liền nhau và từ nằm trong ngoặc của quy tắc 1 (`đánh giá theo heuristic (nguyên tắc đánh giá)` là lặp).
+
+- **Tính là "từ":** danh từ, động từ, tính từ, kể cả từ ghép (`tính năng`, `thiết kế`, `người dùng`, `đánh giá`). Hai từ ghép chỉ chung một tiếng (`tính năng` và `tính nhân văn`) không tính là lặp.
+- **Không tính:** hư từ và từ ngữ pháp (`và`, `của`, `là`, `các`, `những`, `được`, `đã`, `không`, `này`, `cho`, `với`, `trong`), số, tên riêng, chữ viết tắt (QR, OTP, UX).
+- **Sửa bằng cách đổi cấu trúc trước:** gộp hai vế, bỏ hẳn từ thứ hai vì người đọc đã hiểu, thay bằng `nó`, `đó`, `việc này`, hoặc tách ý sang câu không liền kề. Chỉ thay bằng từ đồng nghĩa khi cách khác không được.
+- **Không thay thuật ngữ bằng từ đồng nghĩa.** Nếu `người dùng` phải xuất hiện ở hai câu liền nhau, viết lại câu để bỏ một lần; đừng đổi một lần thành `khách hàng` hay `người sử dụng`, vì đổi tên một khái niệm làm người đọc tưởng là hai thứ khác nhau.
+- **Không áp dụng cho:** trích dẫn nguyên văn (lời người dùng, điều khoản, nội dung pháp lý) và chữ trên giao diện khi lặp là để nhất quán (nút `Chuyển tiền` trên màn hình `Chuyển tiền`).
+- Trước khi trả kết quả, đọc lại từng cặp câu liền nhau, đánh dấu mọi từ xuất hiện hai lần, và sửa hết.
+
+### 3. Nhấn nhá: ngắt câu cho dễ đọc và không bị hiểu sai
+
+**Dùng dấu câu để chia câu thành từng nhịp ngắn, và để những từ đứng cạnh nhau không ghép thành một nghĩa khác.**
+
+**Ngắt nhịp**
+- Mỗi câu một ý chính. Câu dài quá khoảng 25 chữ, hoặc có từ ba vế trở lên, thì tách thành hai câu bằng dấu chấm.
+- Đặt dấu phẩy sau phần mở đầu câu: thời gian, điều kiện, lý do, nơi chốn. `Sau khi kiểm thử với 8 người, chúng tôi bỏ bước xác nhận.` `Nếu chưa nhận được mã, hãy chờ 60 giây.`
+- Đặt dấu phẩy giữa các vế có chủ ngữ riêng, và trước các từ nối như `nhưng`, `vì vậy`, `nên` khi vế sau dài.
+- Liệt kê từ ba mục trở lên thì ngăn bằng dấu phẩy. Mục nào dài thì chuyển thành gạch đầu dòng.
+- Dấu hai chấm trước phần giải thích hoặc liệt kê. Dấu chấm phẩy chỉ dùng giữa hai vế dài, đã có dấu phẩy bên trong.
+- Không rải dấu phẩy sau mỗi vài chữ. Không đặt dấu phẩy giữa chủ ngữ và vị ngữ; nếu chủ ngữ quá dài, viết lại câu.
+- Hạn chế dấu gạch ngang dài và dấu ba chấm; dùng dấu phẩy hoặc dấu chấm thay.
+
+**Tránh hai từ đứng cạnh ghép thành nghĩa khác**
+
+Tiếng Việt ghép từ rất tự do, nên hai từ đứng cạnh nhau có thể bị đọc thành một từ ghép khác hẳn ý người viết. Sau khi viết, đọc từng chỗ hai từ nối nhau và hỏi: có cách đọc nào khác không?
+
+| Dễ hiểu sai | Có thể đọc thành | Sửa |
+|---|---|---|
+| Người dùng thử tính năng mới | `người dùng thử` (người dùng bản dùng thử) | `Người dùng đã thử tính năng mới` |
+| Khách hàng mới tạo tài khoản | `khách hàng mới` (khách hàng chưa từng dùng) | `Khách hàng vừa tạo tài khoản` |
+| Màn hình đăng nhập lại báo lỗi | `đăng nhập lại` (đăng nhập lần nữa), hay màn hình `lại báo lỗi` | `Màn hình đăng nhập vẫn báo lỗi` |
+| Nhóm nghiên cứu người dùng lớn tuổi | `nhóm nghiên cứu` là đơn vị, hay nhóm đang nghiên cứu | `Nhóm đã nghiên cứu người dùng lớn tuổi` |
+| Màn hình chuyển tiền nhanh | `chuyển tiền nhanh` là tên tính năng, hay màn hình chuyển nhanh | `Màn hình Chuyển tiền nhanh` (viết hoa tên tính năng) hoặc tách câu |
+
+Cách sửa, theo thứ tự ưu tiên:
+1. Thêm một hư từ chỉ thời gian hay quan hệ: `đã`, `vừa`, `đang`, `sẽ`, `thì`, `là`, `của`, `cho`.
+2. Đặt dấu phẩy hoặc dấu chấm giữa hai từ nếu chúng thuộc hai vế khác nhau.
+3. Đảo trật tự hoặc viết lại câu.
+4. Viết hoa hoặc đặt tên tính năng, tên màn hình trong ngoặc kép để tách khỏi phần còn lại.
+
+Với chữ trên giao diện: nút không có dấu chấm cuối; thông báo từ hai câu trở lên thì mỗi câu kết thúc bằng dấu chấm.
+
+## Học từ chỉnh sửa
+
+Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để lần sau không phải sửa nữa.
+
+**Khi nào ghi**
+- người dùng skill sửa trực tiếp bản viết (dán lại bản đã chỉnh), hoặc nói rõ cách muốn khác: "không, dùng…", "đừng viết…", "từ này nghe…".
+- người dùng skill chọn một trong các phương án skill đưa ra và nói lý do.
+- Không ghi khi người dùng skill chỉ đổi nội dung (thêm thông tin, đổi số liệu, sửa tên riêng), vì đó không phải cách viết.
+
+**Cách ghi**
+1. So bản của skill với bản người dùng skill sửa. Tìm điểm khác về cách viết: từ, thứ tự, độ dài, giọng, dấu câu.
+2. Rút thành **một quy tắc dùng lại được**, không chép cả đoạn. Ví dụ: người dùng skill đổi `usability testing (kiểm thử khả năng sử dụng)` thành `usability testing (kiểm thử độ dễ dùng)` → ghi vào bảng **Từ ngữ ưa dùng**: `usability testing` → trong ngoặc là `kiểm thử độ dễ dùng`.
+3. Ghi vào đúng phần của [memory.md](memory.md), mỗi mục một dòng, có ngày, kèm một ví dụ trước và sau thật ngắn. Ghi rõ phạm vi: mọi văn bản, chỉ slide, chỉ giao diện…
+4. Trước khi ghi, tìm trong bộ nhớ: đã có mục giống thì không ghi thêm; có mục ngược lại thì thay mục cũ bằng mục mới.
+5. Báo cho người dùng skill bằng một dòng ở cuối câu trả lời: `Đã ghi nhớ: …`. người dùng skill nói "đừng ghi" thì xóa mục đó.
+
+**Không tự ghi**
+- Điều chỉnh đi ngược một quy tắc bắt buộc: hỏi người dùng skill có muốn đổi quy tắc đó không, rồi mới sửa `SKILL.md`.
+- Điều người dùng skill nói chỉ cho lần này ("lần này thì viết trang trọng hơn").
+- Thông tin riêng tư hay nội dung bảo mật: tên khách hàng, số tài khoản, số liệu nội bộ.
+
+**Giữ bộ nhớ gọn**
+- Khi `memory.md` dài quá 150 dòng, gộp các mục giống nhau và bỏ mục đã có quy tắc mới thay thế.
+- Một mục được áp dụng nhiều lần và người dùng skill đồng ý thì có thể chuyển thành quy tắc bắt buộc trong `SKILL.md`; ghi tên nó vào phần **Đã đổi thành quy tắc bắt buộc** của bộ nhớ.
+
+## Mức can thiệp
+
+- **Giữ nguyên** khi câu đã rõ và đúng giọng.
+- **Sửa nhẹ** (mặc định): đổi từ, tách câu, đảo ý chính lên đầu, giữ cấu trúc và giọng của người viết.
+- **Viết lại sâu** chỉ khi được nhờ, hoặc khi bản gốc khó hiểu đến mức sửa nhẹ không cứu được; khi đó nói rõ là đã viết lại.
+- **Góp ý hoặc hỏi** khi muốn viết đúng cần thông tin chưa có, hoặc khi có hai cách hiểu.
+- **Báo vấn đề thiết kế** (với chữ trên giao diện) khi lỗi nằm ở thiết kế chứ không ở chữ.
+
+## Không làm
+
+- Không thêm thông tin, ví dụ, số liệu hay cảm xúc mà bản gốc không có.
+- Không đổi giọng của người viết thành giọng thông cáo báo chí, giọng sách giáo khoa hay giọng tổng đài.
+- Không chêm tiếng Anh cho sang. Không để từ tiếng Anh nào thiếu từ tiếng Việt trong ngoặc.
+- Không lặp từ trong cùng câu hoặc ở câu liền kề.
+- Không viết câu dài một hơi, và không để hai từ đứng cạnh nhau tạo ra nghĩa khác.
+- Không thêm emoji, chấm than hay tính từ quảng cáo nếu bản gốc không có.
+- Không đánh giá văn bản có phải do AI viết hay không.
+
+## Đầu ra
+
+- **Một câu hoặc một đoạn:** trả bản đã sửa. Khi có lựa chọn đáng cân nhắc (giọng trang trọng hơn hay gần gũi hơn, ngắn hơn cho slide), đưa thêm một hoặc hai phương án, mỗi phương án một dòng nói khi nào dùng.
+- **Chữ trên một màn hình hay một luồng:** bảng `Vị trí | Hiện tại | Đề xuất | Lý do`.
+- **Review:** theo [review](references/review.md).
+- Chỉ giải thích lựa chọn khi được hỏi hoặc khi bản sửa đổi nghĩa. Không thêm lời dẫn hay lời chào trước và sau bản sửa.
