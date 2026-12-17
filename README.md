@@ -15,12 +15,25 @@ Created by **Vũ Thái Ngân**.
 
 ## Hard rules
 
-Four rules apply to every piece of writing the skill produces. They override all its other guidance.
+Five rules apply to every piece of writing the skill produces. They override all its other guidance.
 
 1. **Every English term gets its Vietnamese meaning in brackets, every time it appears:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`. If a common Vietnamese word exists, the skill uses that instead. Names (Figma, VNPAY) and everyday abbreviations (QR, OTP, UX, UI) are exempt. Interface text uses Vietnamese only, because brackets would clutter the screen.
 2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing. One exception: when a verb must name the noun it acts on (*bỏ luồng*, not just *bỏ*), that noun may repeat once. Only one sentence per paragraph may use this exception, and the rest of that paragraph follows the strict rule. On slides, each slide counts as a paragraph.
 3. **Pacing (nhấn nhá):** short sentences, with commas and full stops placed to guide the eye. The skill also checks every point where two words meet, because Vietnamese compounds so freely that neighbouring words can form an unintended meaning.
-4. **A final wording check before any output.** After writing, the skill rereads its draft as a checker, not as the writer. It matches every phrase of the source to a place in the output, so nothing gets dropped; multi-word terms such as *onboarding flow* must survive whole. It then reruns rules 1 to 3 and checks the memory file. For long texts, it hands this check to a separate agent that hasn't seen the drafting, when that tool is available.
+4. **A final check before any output.** After writing, the skill rereads its draft as a checker, not as the writer, and works through these steps in order:
+   - **All facts are there.** It lists every fact in the source, including each relationship and cross-reference (*figure 4 uses the error rates from table 2*), and finds each one in the output. Multi-word terms such as *onboarding flow* must survive whole.
+   - **Every fact is stated correctly.** A specific reference stays specific: *table 2* never becomes a vague *the same data*. A noun that points back says which one (*ảnh chụp màn hình ở hình 5*, not *các ảnh chụp*). Pronouns point to exactly one thing, and nothing is added or widened.
+   - **No redundant words.** Each two-word phrase is tested: drop one word, is any meaning lost? If not, it goes (*copy* is *nội dung*, never *nội dung chữ*).
+   - **One English word, one Vietnamese term.** Each English word maps to the single term Vietnamese designers actually use (*deck* → *bài thuyết trình*, *readout* → *báo cáo kết quả*). No extra words are squeezed into a sentence to explain an English nuance; if the nuance matters, it goes in the brackets or in a note. Between two translations, the shorter wins unless the longer adds a fact.
+   - **Punctuation is easy to read.** Commas where the reader needs a pause, full stops to end ideas, long sentences split.
+   - **Rules 1, 2, 3 and 5 and the memory file**, checked again, including the last word of every sentence.
+   - **Back-translation.** The skill translates its output back into the source language, word for word, and lines it up with the original to catch anything **extra** (*nội dung chữ* comes back as "text content"), **missing** (*dùng cùng số liệu* comes back as "uses the same data", losing "table 2") or **shifted** (*để ít ai bỏ dở hơn* comes back as "so fewer people quit", the wrong register for "reduce drop-off").
+
+   For long texts, it hands this check to a separate agent that hasn't seen the drafting, when that tool is available.
+
+5. **No vague endings.** Every sentence ends on something concrete, a noun, figure, action or result, never on *đó*, *này*, *kể trên*, *sau đó* or a verb missing its object. *Cập nhật sau đó* becomes *cập nhật sau mỗi đợt kiểm thử*. The only exception is *như sau:* right before a list.
+
+When rules conflict, facts come first, then readability, then no repetition, then style. The skill will repeat a word rather than lose or blur a fact, and notes where it did so.
 
 ## It learns from your corrections
 
@@ -28,7 +41,9 @@ The skill keeps a memory file, `memory.md`, and reads it before every task.
 
 When you correct its output, it compares its version with yours, turns the difference into one reusable rule, and saves it with the date and a short before/after example. It confirms in one line (`Đã ghi nhớ: …`), and you can say *đừng ghi* to undo it. Next time it applies the rule without being asked.
 
-Because the memory settles choices up front (how you translate a term, phrases you dislike), the skill often skips its longer reference guides, which saves tokens.
+When the correction is about how a term is translated, it also updates the vocabulary list (`references/ux-terms.md`), so every later text uses your term from the first draft.
+
+Because the memory and the vocabulary list settle choices up front (how you translate a term, phrases you dislike), the skill often skips its longer reference guides, which saves tokens.
 
 It does not save one-off requests, content changes (new facts, names, numbers) or private details. Anything that would override a hard rule needs your approval first.
 
@@ -112,14 +127,14 @@ Start a new Claude session. The skill loads on its own when you ask for Vietname
 
 | File | What it holds |
 |---|---|
-| `SKILL.md` | The instructions: modes, steps, the four hard rules, the learning loop |
+| `SKILL.md` | The instructions: modes, steps, the five hard rules, the learning loop |
 | `memory.md` | What the skill has learned from corrections |
 | `references/components.md` | Writing each interface element, with examples |
 | `references/banking.md` | Money, fees, OTP, security wording and transaction states |
 | `references/voice.md` | Forms of address, tone by moment, consistency |
 | `references/writing.md` | Everyday writing and English-to-Vietnamese translation |
 | `references/slides.md` | Slides, case studies, short project descriptions |
-| `references/ux-terms.md` | UX/UI vocabulary: what to say in Vietnamese, what to keep in English, and the Vietnamese to put in brackets |
+| `references/ux-terms.md` | UX/UI vocabulary: what to say in Vietnamese, what to keep in English, and the Vietnamese to put in brackets. Grows with your corrections |
 | `references/review.md` | An 18-point microcopy checklist tied to Nielsen's heuristics and WCAG 2.2 |
 
 ## What it will not do

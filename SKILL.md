@@ -15,7 +15,7 @@ Viết tiếng Việt như một người làm UX giỏi viết: rõ, cụ thể
 
 **Trước khi làm bất cứ việc gì khác, đọc [memory.md](memory.md).** File này ghi những gì người dùng skill đã sửa ở các lần trước: từ ngữ ưa dùng, quy tắc học được, những gì cần tránh. Áp dụng tất cả vào bản viết lần này.
 
-- Bộ nhớ đi trước các hướng dẫn trong `references/`. Chỉ bốn quy tắc bắt buộc đứng trên nó.
+- Bộ nhớ đi trước các hướng dẫn trong `references/`. Chỉ năm quy tắc bắt buộc đứng trên nó.
 - Nếu bộ nhớ đã trả lời được câu hỏi (ví dụ đã có cách dịch một thuật ngữ), dùng luôn, không cần mở tài liệu tra cứu cho điểm đó. Như vậy đỡ tốn token (lượt xử lý).
 - Bộ nhớ trống thì làm theo hướng dẫn chung như bình thường.
 
@@ -48,16 +48,16 @@ Với mọi loại, xem thêm [giọng và cách xưng hô](references/voice.md)
    - Ý chính lên đầu: câu trả lời, kết luận hoặc việc cần làm.
    - Viết bằng động từ, không bằng chuỗi danh từ: `chúng tôi phỏng vấn 12 người dùng`, không `việc thực hiện phỏng vấn đối với 12 người dùng`.
    - Cụ thể thay cho chung chung: một con số, một ví dụ, một tên màn hình, thay cho `nhiều`, `đáng kể`, `tối ưu`.
-   - Thuật ngữ chuyên môn theo [thuật ngữ UX/UI](references/ux-terms.md), và luôn theo bốn **quy tắc bắt buộc** bên dưới.
+   - Thuật ngữ chuyên môn theo [thuật ngữ UX/UI](references/ux-terms.md), và luôn theo năm **quy tắc bắt buộc** bên dưới.
    - Câu nào đã ổn thì để yên.
 
-4. **Đọc lại như người nhận.** Rà theo bốn [quy tắc bắt buộc](#quy-tắc-bắt-buộc). Đọc thành tiếng trong đầu: người Việt có nói câu này không? Có câu nào phải đọc hai lần mới hiểu? Có câu nào bỏ đi mà không mất gì?
+4. **Đọc lại như người nhận.** Rà theo năm [quy tắc bắt buộc](#quy-tắc-bắt-buộc). Đọc thành tiếng trong đầu: người Việt có nói câu này không? Có câu nào phải đọc hai lần mới hiểu? Có câu nào bỏ đi mà không mất gì?
 
 5. **So lại với bước 2.** Từng con số, từng tên, từng chữ `không`, `chưa`. Nếu bản sửa làm đổi nghĩa, quay lại bản gốc hoặc hỏi người viết.
 
 ## Quy tắc bắt buộc
 
-Bốn quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và phương án thay thế. Chúng đứng trên các hướng dẫn khác; khi xung đột, làm theo quy tắc.
+Năm quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và phương án thay thế. Chúng đứng trên các hướng dẫn khác; khi xung đột, làm theo quy tắc.
 
 ### 1. Từ tiếng Anh luôn có từ tiếng Việt trong ngoặc
 
@@ -75,6 +75,7 @@ Bốn quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và
 **Một từ đã dùng thì không dùng lại trong cùng câu, và không dùng lại ở câu ngay trước hoặc ngay sau.** Tính cả các gạch đầu dòng liền nhau và từ nằm trong ngoặc của quy tắc 1 (`đánh giá theo heuristic (nguyên tắc đánh giá)` là lặp).
 
 - **Tính là "từ":** danh từ, động từ, tính từ, kể cả từ ghép (`tính năng`, `thiết kế`, `người dùng`, `đánh giá`). Hai từ ghép chỉ chung một tiếng (`tính năng` và `tính nhân văn`) không tính là lặp.
+- **Không tính nhãn đầu mục** trong danh sách hay bảng (`Bảng 2:`, `Bước 1:`, `Lỗi kết nối:`): nhãn là tên gọi, giống tên riêng.
 - **Không tính:** hư từ và từ ngữ pháp (`và`, `của`, `là`, `các`, `những`, `được`, `đã`, `không`, `này`, `cho`, `với`, `trong`), số, tên riêng, chữ viết tắt (QR, OTP, UX).
 - **Sửa bằng cách đổi cấu trúc trước:** gộp hai vế, bỏ hẳn từ thứ hai vì người đọc đã hiểu, thay bằng `nó`, `đó`, `việc này`, hoặc tách ý sang câu không liền kề. Chỉ thay bằng từ đồng nghĩa khi cách khác không được.
 - **Áp dụng cả cho thuật ngữ** (`luồng`, `người dùng`, `thiết kế`): không có ngoại lệ chỉ vì đó là thuật ngữ. Ngoại lệ duy nhất là mục dưới đây.
@@ -121,19 +122,58 @@ Với chữ trên giao diện: nút không có dấu chấm cuối; thông báo 
 
 ### 4. Soát chữ lần cuối trước khi trả kết quả
 
-**Không trả bản nào khi chưa qua lượt soát này.** Đây là một lượt riêng, làm sau khi đã viết xong, đọc bản cuối với con mắt của người kiểm tra chứ không phải người viết.
+**Không trả bản nào khi chưa qua lượt soát này.** Đây là một lượt riêng, làm sau khi đã viết xong, đọc bản cuối với con mắt của người kiểm tra chứ không phải người viết. Lượt soát kiểm theo thứ tự: **đủ dữ kiện, đúng dữ kiện, không thừa chữ, dấu câu dễ đọc**, rồi **dịch ngược** bản cuối để bắt những gì còn sót.
 
-**a. Đối chiếu từng cụm với bản gốc, để không rơi chữ.**
-- Chia bản gốc thành từng cụm có nội dung: thuật ngữ, danh từ, động từ, số liệu, điều kiện, phủ định.
-- Với mỗi cụm, chỉ ra nó nằm ở đâu trong bản cuối: đã dịch, đã giữ nguyên, hay cố ý bỏ (và vì sao).
-- **Thuật ngữ nhiều chữ phải còn đủ.** `onboarding flow` không được rút thành `onboarding`; `sign-up form` không được rút thành `đăng ký`. Mất một chữ là mất một phần nghĩa: `luồng onboarding (hướng dẫn ban đầu)` là cả chuỗi màn hình, không chỉ là việc hướng dẫn.
-- Cụm nào không tìm thấy trong bản cuối thì thêm lại, trừ khi cố ý bỏ vì đó là lời dẫn rỗng; khi cố ý bỏ, nói ra trong phần ghi chú.
+**a. Đủ dữ kiện: lập bảng dữ kiện của bản gốc, rồi tìm từng dòng trong bản cuối.**
+- Tách bản gốc thành từng dữ kiện: ai, làm gì, cái gì, ở đâu, khi nào, bao nhiêu, điều kiện, phủ định, thuật ngữ.
+- **Tách riêng mọi quan hệ và tham chiếu.** Đây là loại dữ kiện hay bị rơi nhất: `hình 4 vẽ tỷ lệ lỗi lấy từ bảng 2`, `ảnh chụp ở hình 5 minh họa các lỗi trong bảng 2`, `số liệu lấy từ nhật ký hệ thống`, `cập nhật sau mỗi đợt kiểm thử`. Mỗi quan hệ là một dòng riêng trong bảng.
+- Với mỗi dòng, chỉ ra vị trí trong bản cuối. Dòng nào không tìm thấy thì thêm lại, trừ khi cố ý bỏ vì đó là lời dẫn rỗng; khi cố ý bỏ, nói ra trong phần ghi chú.
+- **Thuật ngữ nhiều chữ phải còn đủ.** `onboarding flow` không được rút thành `onboarding`; `sign-up form` không được rút thành `đăng ký`.
 
-**b. Chạy lại ba quy tắc trên.** Từ tiếng Anh nào thiếu ngoặc; từ nào lặp ở hai câu liền nhau; câu nào quá dài hay có hai từ ghép thành nghĩa khác. Sửa một chỗ thì soát lại cả câu đó và hai câu bên cạnh, vì cách sửa có thể tạo lỗi mới.
+**b. Đúng dữ kiện: mỗi dữ kiện phải được nói lại chính xác như bản gốc.**
+- **Tham chiếu cụ thể phải giữ cụ thể.** Bản gốc nói `Table 2` thì bản cuối nói `bảng 2`, không thay bằng `cùng số liệu`, `kể trên`, `phần trước`. Những cụm mơ hồ đó làm mất dữ kiện dù câu vẫn đọc trôi.
+- **Danh từ nhắc lại một thứ đã nói ở chỗ khác phải nói rõ là thứ nào.** `các ảnh chụp` đứng một mình khiến người đọc hỏi: ảnh chụp nào? Viết `ảnh chụp màn hình ở hình 5`. Khi bản gốc chỉ ngầm cho biết (ví dụ `the screenshots` ngay sau đoạn nói về hình 5), nói rõ nguồn và ghi trong phần ghi chú rằng đó là suy ra từ ngữ cảnh.
+- **Không có từ thừa nghĩa.** Mỗi từ phải thêm thông tin; từ nào lặp lại nghĩa của từ bên cạnh thì bỏ. Hay gặp nhất khi dịch một từ tiếng Anh mang nghĩa hẹp: `copy` chỉ là `nội dung`, không phải `nội dung chữ`, vì nội dung vốn là chữ. Các cặp thừa thường gặp: `nội dung chữ`, `quay trở lại`, `tự bản thân`, `cùng nhau hợp tác`, `hoàn toàn tuyệt đối`, `các những`, `mục đích nhằm`, `vẫn còn tiếp tục`, `tăng lên thêm`, `thông tin dữ liệu`. Với mỗi cụm hai từ, hỏi: bỏ một từ thì nghĩa có mất gì không? Không mất thì bỏ.
+- **Cụm từ phải tự nhiên với động từ đi kèm.** `thực hiện việc góp ý` gượng; viết `góp ý`. `tiến hành kiểm thử người dùng` nặng; viết `kiểm thử với người dùng`. Đọc lại từng cặp động từ và danh từ: người Việt có nói như vậy không?
+- **Đại từ phải chỉ đúng một thứ.** `cả hai`, `chúng`, `những câu ấy` chỉ được dùng khi người đọc không thể hiểu sang thứ khác. Có hai cách hiểu thì viết rõ danh từ.
+- Không thêm dữ kiện bản gốc không có. Khi tiếng Việt buộc phải thêm (ví dụ thêm chủ ngữ cho câu bị động), ghi rõ trong phần ghi chú.
+- Giữ đúng phạm vi: `đôi khi` không thành `luôn`; `ít nhất` không thành `khoảng`; `screenshots or screen recordings` không thành chỉ `ảnh chụp màn hình`.
 
-**c. So lại bộ nhớ.** Bản cuối có dùng đúng các từ trong [memory.md](memory.md) không.
+**b2. Một từ tiếng Anh, một thuật ngữ tiếng Việt.** Lỗi thừa từ thường đến từ việc cố nhồi sắc thái của từ tiếng Anh vào câu tiếng Việt bằng cách ghép thêm chữ (`copy` → `nội dung chữ`).
+- Mỗi từ tiếng Anh ứng với **một** thuật ngữ mà người làm nghề ở Việt Nam thật sự dùng: `copy` → `nội dung`, `deck` → `bài thuyết trình`, `readout` → `báo cáo kết quả`. Tra [thuật ngữ UX/UI](references/ux-terms.md) và [bộ nhớ](memory.md) trước.
+- Không thêm chữ vào câu chỉ để giải thích từ tiếng Anh. Sắc thái thật sự quan trọng thì đặt trong ngoặc của quy tắc 1, hoặc nói trong phần ghi chú cho người dùng skill, không chen vào câu.
+- Phân vân giữa hai cách dịch thì chọn cách ngắn hơn, trừ khi cách dài hơn mang thêm một dữ kiện có trong bản gốc.
 
-**d. Văn bản dài** (từ khoảng 150 chữ trở lên): nếu có công cụ giao việc cho một agent (trợ lý phụ) khác, giao lượt soát a đến c cho nó, kèm bản gốc và bản cuối, để có một người đọc chưa thấy quá trình viết. Không có công cụ đó thì tự soát, chậm từng câu.
+**c. Dấu câu dễ đọc.** Mỗi câu có đủ dấu phẩy để ngắt ý, dấu chấm để kết ý; câu dài quá khoảng 25 chữ thì tách; danh sách và nhãn đầu mục có dấu hai chấm. Đọc to trong đầu: chỗ nào phải ngừng lấy hơi mà không có dấu, thêm dấu.
+
+**d. Chạy lại các quy tắc 1, 2, 3 và 5, rồi so lại [bộ nhớ](memory.md).** Từ tiếng Anh nào thiếu ngoặc; từ nào lặp ở hai câu liền nhau; hai từ nào ghép thành nghĩa khác; câu nào kết bằng từ mơ hồ (đọc riêng chữ cuối của từng câu); bản cuối có dùng đúng các từ trong bộ nhớ không. Sửa một chỗ thì soát lại cả câu đó và hai câu bên cạnh, vì cách sửa có thể tạo lỗi mới.
+
+**e. Dịch ngược để so (với bản dịch, và với bản sửa có đổi nhiều chữ).** Dịch bản cuối ngược về ngôn ngữ của bản gốc, sát từng chữ, rồi đặt cạnh bản gốc. Tìm ba loại lệch:
+- **Thừa:** bản dịch ngược có chữ mà bản gốc không có. `nội dung chữ` → *"text content"*, trong khi gốc chỉ là *"copy"*: bỏ chữ thừa.
+- **Thiếu:** bản gốc có ý mà bản dịch ngược không có. `dùng cùng số liệu` → *"uses the same data"*, trong khi gốc là *"uses the error rates from Table 2"*: thêm lại tham chiếu.
+- **Lệch:** cùng ý nhưng sai giọng hay sai mức độ. `để ít ai bỏ dở hơn` → *"so fewer people quit"*, trong khi gốc là *"reduce drop-off"*: sửa cho đúng văn phong.
+Mỗi chỗ lệch phải được sửa, hoặc ghi chú vì sao giữ.
+
+**f. Văn bản dài** (từ khoảng 150 chữ trở lên): nếu có công cụ giao việc cho một agent (trợ lý phụ) khác, giao lượt soát a đến e cho nó, kèm bản gốc và bản cuối, để có một người đọc chưa thấy quá trình viết. Không có công cụ đó thì tự soát, chậm từng câu.
+
+### 5. Không kết câu bằng từ mơ hồ
+
+**Câu nào cũng phải kết thúc bằng một từ cụ thể: danh từ, con số, hành động hay kết quả mà người đọc hiểu ngay, không phải tìm ngược lại.** Cuối câu là chỗ người đọc dừng mắt và nhớ lâu nhất; kết bằng một từ mơ hồ là bỏ phí chỗ đó.
+
+- **Từ mơ hồ ở cuối câu:** `đó`, `này`, `kia`, `vậy`, `thế`, `trên`, `kể trên`, `như trên`, `trước đó`, `sau đó`, `điều này`, `việc này`, `các thứ khác`, `phần còn lại`, `v.v.`, `vân vân`, `và nhiều hơn nữa`.
+- **Động từ thiếu đối tượng ở cuối câu** cũng tính là mơ hồ khi đối tượng không nằm ngay trong vế đó: `…sau khi kết thúc`, `…rồi hoàn thành`, `…để xử lý`. Nói rõ cái gì kết thúc, hoàn thành, được xử lý.
+- **Cách sửa:** đưa danh từ hoặc dữ kiện cụ thể về cuối câu. `nhóm cập nhật bảng này sau đó` → `nhóm cập nhật bảng này sau mỗi đợt kiểm thử`. `các lỗi kể trên` ở cuối câu → gọi tên lỗi.
+- **Ngoại lệ:** `như sau:` ngay trước một danh sách; trích dẫn nguyên văn; câu hỏi ngắn trên giao diện mà đối tượng đã nằm ngay trong câu (`Xóa người nhận "Mẹ"?`).
+- Quy tắc này thuộc nhóm **dễ đọc** trong thứ tự ưu tiên: đứng trên quy tắc không lặp từ. Nếu phải lặp một từ để kết câu cho rõ, hãy thử viết lại trước; không được thì chấp nhận lặp và ghi chú.
+
+### Thứ tự ưu tiên khi các quy tắc mâu thuẫn
+
+1. **Đủ và đúng dữ kiện.**
+2. **Dễ đọc:** dấu câu, câu ngắn, không có hai từ ghép thành nghĩa khác, không kết câu bằng từ mơ hồ.
+3. **Không lặp từ.**
+4. **Văn phong và độ gọn.**
+
+Khi không lặp từ thì phải bỏ hoặc làm mờ một dữ kiện, giữ dữ kiện và chấp nhận lặp. Trước đó, thử mọi cách viết lại; chỉ lặp khi không còn cách nào khác, lặp ít nhất có thể, và ghi chỗ lặp đó trong phần ghi chú.
 
 ## Học từ chỉnh sửa
 
@@ -148,7 +188,8 @@ Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để
 1. So bản của skill với bản người dùng skill sửa. Tìm điểm khác về cách viết: từ, thứ tự, độ dài, giọng, dấu câu.
 2. Rút thành **một quy tắc dùng lại được**, không chép cả đoạn. Ví dụ: người dùng skill đổi `usability testing (kiểm thử khả năng sử dụng)` thành `usability testing (kiểm thử độ dễ dùng)` → ghi vào bảng **Từ ngữ ưa dùng**: `usability testing` → trong ngoặc là `kiểm thử độ dễ dùng`.
 3. Ghi vào đúng phần của [memory.md](memory.md), mỗi mục một dòng, có ngày, kèm một ví dụ trước và sau thật ngắn. Ghi rõ phạm vi: mọi văn bản, chỉ slide, chỉ giao diện…
-4. Trước khi ghi, tìm trong bộ nhớ: đã có mục giống thì không ghi thêm; có mục ngược lại thì thay mục cũ bằng mục mới.
+3b. **Nếu điều được sửa là cách dịch một thuật ngữ**, ghi thêm vào [thuật ngữ UX/UI](references/ux-terms.md): sửa dòng cũ nếu đã có, thêm dòng mới vào đúng bảng nếu chưa có. Lần sau, mọi văn bản dùng thuật ngữ đó ngay từ đầu.
+4. Trước khi ghi, tìm trong bộ nhớ và bảng thuật ngữ: đã có mục giống thì không ghi thêm; có mục ngược lại thì thay mục cũ bằng mục mới.
 5. Báo cho người dùng skill bằng một dòng ở cuối câu trả lời: `Đã ghi nhớ: …`. người dùng skill nói "đừng ghi" thì xóa mục đó.
 
 **Không tự ghi**
@@ -176,6 +217,7 @@ Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để
 - Không lặp từ trong cùng câu hoặc ở câu liền kề.
 - Không viết câu dài một hơi, và không để hai từ đứng cạnh nhau tạo ra nghĩa khác.
 - Không trả kết quả khi chưa soát lần cuối, và không để rơi chữ nào của bản gốc.
+- Không kết câu bằng từ mơ hồ như `đó`, `này`, `kể trên`, `sau đó`.
 - Không thêm emoji, chấm than hay tính từ quảng cáo nếu bản gốc không có.
 - Không đánh giá văn bản có phải do AI viết hay không.
 

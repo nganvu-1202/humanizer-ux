@@ -40,6 +40,12 @@ Những từ này có từ Việt quen thuộc. Dùng từ Việt; chỉ khi bu�
 | feedback | góp ý |
 | launch / release | ra mắt / phát hành |
 | onboarding | hướng dẫn ban đầu |
+| copy (trên trang chiếu, trang web, quảng cáo) | nội dung (không viết `nội dung chữ`) |
+| deck | bài thuyết trình |
+| readout (nghiên cứu) | báo cáo kết quả |
+| audience | người xem |
+| executives | ban lãnh đạo |
+| hiring manager | quản lý tuyển dụng |
 | error message | thông báo lỗi |
 | empty state | trạng thái trống |
 | flow | luồng |
