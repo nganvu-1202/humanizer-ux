@@ -18,6 +18,7 @@ Từ hoặc cách dịch người dùng skill đã chọn. Luôn dùng đúng nh
 
 Cách viết người dùng skill muốn, rút ra từ những lần sửa.
 
+- [17/12/2026] Con số luôn kèm đơn vị và nói rõ đếm cái gì, kể cả trong phép cộng và số trong ngoặc. Ví dụ: "chuẩn bị 13 + 1 luồng ngắn 11,5" → "13 ngày công chuẩn bị, 11,5 ngày công đánh giá 1 luồng ngắn". Áp dụng: mọi văn bản. Đã thành một phần của quy tắc bắt buộc 5.
 - [17/12/2026] Câu nào không hiểu được từ chính nó và câu liền trước thì luôn phải sửa: nói rõ chức năng, mô tả rõ đối tượng, hoặc chỉ chỗ xem trong ngoặc. Danh từ chỉ loại (`tài liệu`, `danh sách`, `kết quả`) luôn cần phần bổ nghĩa, và phải soát lại cả cách sửa. Ví dụ: "chốt danh sách" → "chốt danh sách luồng"; "kiểm tra kết quả đếm" vẫn chưa đạt. Áp dụng: mọi văn bản. Đã thành quy tắc bắt buộc 5.
 - [17/12/2026] Tiêu đề và nhãn phải nêu đối tượng, không dùng động từ trơ trọi. Ví dụ: "Giai đoạn 1: chuẩn bị" → "Giai đoạn 1: chuẩn bị dữ liệu và mẫu báo cáo". Soát cả chữ có sẵn trong bản gốc, và soát toàn bộ văn bản chứ không chỉ chỗ đã sửa. Áp dụng: mọi văn bản. Đã thành một phần của quy tắc bắt buộc 4 và 5.
 - [17/12/2026] Không kết câu bằng từ mơ hồ. Ví dụ: "cập nhật sau đó" → "cập nhật sau mỗi đợt kiểm thử". Áp dụng: mọi văn bản. Đã thành quy tắc bắt buộc 5.

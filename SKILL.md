@@ -171,12 +171,13 @@ Mỗi chỗ lệch phải được sửa, hoặc ghi chú vì sao giữ.
 - Đọc riêng **cụm cuối** của câu, tiêu đề hay ô bảng, rồi hỏi các câu hỏi trên. Câu trả lời phải nằm trong chính câu đó hoặc câu liền trước.
 - **Danh từ chỉ loại luôn cần phần bổ nghĩa:** `tài liệu`, `danh sách`, `kết quả`, `dữ liệu`, `số liệu`, `mẫu`, `chỉ số`, `báo cáo`, `nội dung`, `thông tin`, `phần`, `hạng mục`. Đứng một mình thì chúng không trả lời được câu hỏi nào.
 - **Soát cả cách sửa.** Sửa xong một cụm cuối, hỏi lại đúng các câu hỏi ấy với cụm mới, cho đến khi không còn gì để hỏi. `kiểm tra kết quả đếm` vẫn chưa đạt, vì người đọc sẽ hỏi: đếm cái gì?
-- Khi soát lần cuối, **liệt kê riêng cụm cuối của mọi câu, tiêu đề, nhãn và ô bảng**, rồi thử từng cụm. Không dựa vào danh sách từ xấu đã biết, vì danh sách nào cũng thiếu.
+- Khi soát lần cuối, **liệt kê riêng cụm cuối của mọi câu, tiêu đề, nhãn và ô bảng, cùng mọi con số**, rồi thử từng mục: con số nào chưa có đơn vị và chưa nói rõ đếm cái gì thì sửa. Không dựa vào danh sách từ xấu đã biết, vì danh sách nào cũng thiếu.
 
 **Những trường hợp thường gặp**
 - **Từ mơ hồ ở cuối câu:** `đó`, `này`, `kia`, `vậy`, `thế`, `trên`, `kể trên`, `như trên`, `trước đó`, `sau đó`, `điều này`, `việc này`, `các thứ khác`, `phần còn lại`, `v.v.`, `vân vân`, `và nhiều hơn nữa`. `nhóm cập nhật bảng này sau đó` → `nhóm cập nhật bảng này sau mỗi đợt kiểm thử`.
 - **Động từ thiếu đối tượng:** `…sau khi kết thúc`, `…rồi hoàn thành`, `…để xử lý`, `…trước khi báo cáo`. Nói rõ cái gì kết thúc, hoàn thành, được xử lý, được báo cáo.
 - **Tiêu đề, nhãn bảng, nhãn đầu mục là động từ trơ trọi:** `thiết lập`, `xử lý`, `triển khai`, `chuẩn bị`, `thực hiện`, `tổng hợp`, `so sánh`, `mời`, `khác`. Luôn nêu đối tượng: `Bước 3: xử lý` → `Bước 3: xử lý lỗi thanh toán`. Nhãn cột chỉ có một danh từ quen thuộc (`Bước`, `Đầu ra`, `Rủi ro`) thì không cần sửa, vì từng ô bên dưới đã nói rõ.
+- **Con số không có đơn vị.** Mỗi con số phải đi kèm đơn vị và nói rõ nó đếm cái gì, kể cả trong phép cộng, số trong ngoặc và tổng: `thiết lập 13 + 1 luồng ngắn 11,5` → `13 ngày công chuẩn bị, 11,5 ngày công đánh giá 1 luồng ngắn`; `Ghi lại luồng (2)` → `Ghi lại luồng (2 ngày công)`. Chỉ bỏ đơn vị khi con số nằm trong ô bảng mà tiêu đề cột ngay trên đã ghi đơn vị.
 - **Bỏ phần bổ nghĩa để tránh lặp từ.** Không bao giờ làm vậy: rõ nghĩa đứng trên không lặp từ. `chốt danh sách luồng` giữ nguyên dù câu trước đã có chữ `luồng`.
 
 **Ngoại lệ:** `như sau:` hoặc `gồm:` ngay trước một danh sách nói rõ từng mục; trích dẫn nguyên văn; câu hỏi ngắn trên giao diện mà đối tượng đã nằm ngay trong câu (`Xóa người nhận "Mẹ"?`).
