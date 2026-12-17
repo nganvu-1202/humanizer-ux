@@ -148,7 +148,7 @@ Với chữ trên giao diện: nút không có dấu chấm cuối; thông báo 
 
 **c. Dấu câu dễ đọc.** Mỗi câu có đủ dấu phẩy để ngắt ý, dấu chấm để kết ý; câu dài quá khoảng 25 chữ thì tách; danh sách và nhãn đầu mục có dấu hai chấm. Đọc to trong đầu: chỗ nào phải ngừng lấy hơi mà không có dấu, thêm dấu.
 
-**d. Chạy lại các quy tắc 1, 2, 3 và 5, rồi so lại [bộ nhớ](memory.md).** Từ tiếng Anh nào thiếu ngoặc; từ nào lặp ở hai câu liền nhau; hai từ nào ghép thành nghĩa khác; câu nào kết bằng từ mơ hồ (đọc riêng chữ cuối của từng câu); bản cuối có dùng đúng các từ trong bộ nhớ không. Sửa một chỗ thì soát lại cả câu đó và hai câu bên cạnh, vì cách sửa có thể tạo lỗi mới.
+**d. Chạy lại các quy tắc 1, 2, 3 và 5, rồi so lại [bộ nhớ](memory.md).** Từ tiếng Anh nào thiếu ngoặc; từ nào lặp ở hai câu liền nhau; hai từ nào ghép thành nghĩa khác; câu, tiêu đề hay ô bảng nào chưa tự hiểu được (liệt kê cụm cuối của từng câu và thử theo quy tắc 5, kể cả câu có sẵn trong bản gốc); bản cuối có dùng đúng các từ trong bộ nhớ không. Sửa một chỗ thì soát lại cả câu đó và hai câu bên cạnh, vì cách sửa có thể tạo lỗi mới.
 
 **e. Dịch ngược để so (với bản dịch, và với bản sửa có đổi nhiều chữ).** Dịch bản cuối ngược về ngôn ngữ của bản gốc, sát từng chữ, rồi đặt cạnh bản gốc. Tìm ba loại lệch:
 - **Thừa:** bản dịch ngược có chữ mà bản gốc không có. `nội dung chữ` → *"text content"*, trong khi gốc chỉ là *"copy"*: bỏ chữ thừa.
@@ -158,24 +158,35 @@ Mỗi chỗ lệch phải được sửa, hoặc ghi chú vì sao giữ.
 
 **f. Văn bản dài** (từ khoảng 150 chữ trở lên): nếu có công cụ giao việc cho một agent (trợ lý phụ) khác, giao lượt soát a đến e cho nó, kèm bản gốc và bản cuối, để có một người đọc chưa thấy quá trình viết. Giao **toàn bộ** bản cuối, không chỉ phần đã đổi, và yêu cầu soát cả tiêu đề, nhãn bảng. Không có công cụ đó thì tự soát, chậm từng câu.
 
-### 5. Không kết câu, tiêu đề hay nhãn bằng từ mơ hồ
+### 5. Câu nào cũng phải hiểu được, và không kết bằng chỗ mơ hồ
 
-**Câu nào cũng phải kết thúc bằng một từ cụ thể: danh từ, con số, hành động hay kết quả mà người đọc hiểu ngay, không phải tìm ngược lại.** Cuối câu là chỗ người đọc dừng mắt và nhớ lâu nhất; kết bằng một từ mơ hồ là bỏ phí chỗ đó.
+**Mỗi câu, tiêu đề, nhãn và ô bảng phải hiểu được ngay, chỉ với chính nó và câu liền trước.** Nếu đọc đến đó mà người đọc phải hỏi "cái gì? của cái gì? cho cái gì? cái nào? ở đâu?", câu đó chưa xong và **luôn phải sửa**, kể cả khi câu có sẵn trong bản gốc.
 
-- **Từ mơ hồ ở cuối câu:** `đó`, `này`, `kia`, `vậy`, `thế`, `trên`, `kể trên`, `như trên`, `trước đó`, `sau đó`, `điều này`, `việc này`, `các thứ khác`, `phần còn lại`, `v.v.`, `vân vân`, `và nhiều hơn nữa`.
-- **Động từ thiếu đối tượng ở cuối câu** cũng tính là mơ hồ khi đối tượng không nằm ngay trong vế đó: `…sau khi kết thúc`, `…rồi hoàn thành`, `…để xử lý`. Nói rõ cái gì kết thúc, hoàn thành, được xử lý.
-- **Cách sửa:** đưa danh từ hoặc dữ kiện cụ thể về cuối câu. `nhóm cập nhật bảng này sau đó` → `nhóm cập nhật bảng này sau mỗi đợt kiểm thử`. `các lỗi kể trên` ở cuối câu → gọi tên lỗi.
-- **Áp dụng cả cho tiêu đề, nhãn bảng và nhãn đầu mục.** Tiêu đề là chỗ người đọc thấy đầu tiên, nên càng phải nói rõ phần đó nói về cái gì.
-  - **Không dùng động từ trơ trọi làm tiêu đề hay nhãn:** `thiết lập`, `xử lý`, `triển khai`, `chuẩn bị`, `thực hiện`, `tổng hợp`, `khác`. Luôn nêu đối tượng: `Bước 3: xử lý` → `Bước 3: xử lý lỗi thanh toán`; `Giai đoạn 1: chuẩn bị` → `Giai đoạn 1: chuẩn bị dữ liệu và mẫu báo cáo`.
-  - **Thử bằng một câu hỏi:** đọc riêng tiêu đề, người đọc có phải hỏi "cái gì?" không. Có thì thêm đối tượng.
-  - Nhãn cột bảng chỉ có một danh từ quen thuộc (`Bước`, `Đầu ra`, `Rủi ro`) thì không cần sửa, vì nội dung từng ô đã cho biết là gì.
-- **Ngoại lệ:** `như sau:` ngay trước một danh sách; trích dẫn nguyên văn; câu hỏi ngắn trên giao diện mà đối tượng đã nằm ngay trong câu (`Xóa người nhận "Mẹ"?`).
-- Quy tắc này thuộc nhóm **dễ đọc** trong thứ tự ưu tiên: đứng trên quy tắc không lặp từ. Nếu phải lặp một từ để kết câu cho rõ, hãy thử viết lại trước; không được thì chấp nhận lặp và ghi chú.
+**Ba cách sửa, chọn một:**
+1. **Nói rõ chức năng:** câu làm gì, cho ai, để đạt điều gì. `Tạo mẫu tài liệu đặc tả` → `Tạo mẫu tài liệu đặc tả theo dõi hành vi, dùng để ghi từng sự kiện cần đo`.
+2. **Mô tả rõ đối tượng:** gọi đúng tên thứ đang nói, đủ chữ để không nhầm với thứ khác. `chốt danh sách` → `chốt danh sách luồng`; `kiểm tra kết quả` → `kiểm tra toàn bộ số liệu phân tích tác vụ`.
+3. **Chỉ chỗ xem trong ngoặc:** khi mô tả sẽ quá dài, ghi nơi người đọc tìm được thứ đó. `nháp tài liệu` → `nháp báo cáo và tài liệu đặc tả (xem mục 6, cột Trợ lý AI)`. Tham chiếu phải chỉ đúng một chỗ cụ thể: số mục, tên bảng, tên cột, số bước.
+
+**Phép thử, làm cho từng câu:**
+- Đọc riêng **cụm cuối** của câu, tiêu đề hay ô bảng, rồi hỏi các câu hỏi trên. Câu trả lời phải nằm trong chính câu đó hoặc câu liền trước.
+- **Danh từ chỉ loại luôn cần phần bổ nghĩa:** `tài liệu`, `danh sách`, `kết quả`, `dữ liệu`, `số liệu`, `mẫu`, `chỉ số`, `báo cáo`, `nội dung`, `thông tin`, `phần`, `hạng mục`. Đứng một mình thì chúng không trả lời được câu hỏi nào.
+- **Soát cả cách sửa.** Sửa xong một cụm cuối, hỏi lại đúng các câu hỏi ấy với cụm mới, cho đến khi không còn gì để hỏi. `kiểm tra kết quả đếm` vẫn chưa đạt, vì người đọc sẽ hỏi: đếm cái gì?
+- Khi soát lần cuối, **liệt kê riêng cụm cuối của mọi câu, tiêu đề, nhãn và ô bảng**, rồi thử từng cụm. Không dựa vào danh sách từ xấu đã biết, vì danh sách nào cũng thiếu.
+
+**Những trường hợp thường gặp**
+- **Từ mơ hồ ở cuối câu:** `đó`, `này`, `kia`, `vậy`, `thế`, `trên`, `kể trên`, `như trên`, `trước đó`, `sau đó`, `điều này`, `việc này`, `các thứ khác`, `phần còn lại`, `v.v.`, `vân vân`, `và nhiều hơn nữa`. `nhóm cập nhật bảng này sau đó` → `nhóm cập nhật bảng này sau mỗi đợt kiểm thử`.
+- **Động từ thiếu đối tượng:** `…sau khi kết thúc`, `…rồi hoàn thành`, `…để xử lý`, `…trước khi báo cáo`. Nói rõ cái gì kết thúc, hoàn thành, được xử lý, được báo cáo.
+- **Tiêu đề, nhãn bảng, nhãn đầu mục là động từ trơ trọi:** `thiết lập`, `xử lý`, `triển khai`, `chuẩn bị`, `thực hiện`, `tổng hợp`, `so sánh`, `mời`, `khác`. Luôn nêu đối tượng: `Bước 3: xử lý` → `Bước 3: xử lý lỗi thanh toán`. Nhãn cột chỉ có một danh từ quen thuộc (`Bước`, `Đầu ra`, `Rủi ro`) thì không cần sửa, vì từng ô bên dưới đã nói rõ.
+- **Bỏ phần bổ nghĩa để tránh lặp từ.** Không bao giờ làm vậy: rõ nghĩa đứng trên không lặp từ. `chốt danh sách luồng` giữ nguyên dù câu trước đã có chữ `luồng`.
+
+**Ngoại lệ:** `như sau:` hoặc `gồm:` ngay trước một danh sách nói rõ từng mục; trích dẫn nguyên văn; câu hỏi ngắn trên giao diện mà đối tượng đã nằm ngay trong câu (`Xóa người nhận "Mẹ"?`).
+
+Quy tắc này thuộc nhóm **dễ đọc** trong thứ tự ưu tiên, đứng trên quy tắc không lặp từ.
 
 ### Thứ tự ưu tiên khi các quy tắc mâu thuẫn
 
 1. **Đủ và đúng dữ kiện.**
-2. **Dễ đọc:** dấu câu, câu ngắn, không có hai từ ghép thành nghĩa khác, không kết câu bằng từ mơ hồ.
+2. **Dễ đọc:** mỗi câu hiểu được ngay (quy tắc 5), dấu câu, câu ngắn, không có hai từ ghép thành nghĩa khác.
 3. **Không lặp từ.**
 4. **Văn phong và độ gọn.**
 
@@ -223,7 +234,7 @@ Mỗi lần người dùng skill sửa bản viết của skill, ghi lại để
 - Không lặp từ trong cùng câu hoặc ở câu liền kề.
 - Không viết câu dài một hơi, và không để hai từ đứng cạnh nhau tạo ra nghĩa khác.
 - Không trả kết quả khi chưa soát lần cuối, và không để rơi chữ nào của bản gốc.
-- Không kết câu bằng từ mơ hồ như `đó`, `này`, `kể trên`, `sau đó`, và không đặt tiêu đề hay nhãn là một động từ trơ trọi.
+- Không để câu, tiêu đề hay ô bảng nào khiến người đọc phải hỏi "cái gì?": nói rõ chức năng, mô tả rõ đối tượng, hoặc chỉ chỗ xem trong ngoặc.
 - Không bỏ qua câu nào chỉ vì nó có sẵn trong bản gốc.
 - Không thêm emoji, chấm than hay tính từ quảng cáo nếu bản gốc không có.
 - Không đánh giá văn bản có phải do AI viết hay không.

@@ -33,7 +33,7 @@ Five rules apply to every piece of writing the skill produces. They override all
 
 Before editing anything, the skill also reads the whole text once and marks every unclear heading and label. Wording in the original isn't assumed to be right: the original is the source of facts, not the standard for style.
 
-5. **No vague endings or headings.** Every sentence ends on something concrete, a noun, figure, action or result, never on *đó*, *này*, *kể trên*, *sau đó* or a verb missing its object. Headings and labels follow the same rule: never a bare verb such as *chuẩn bị* or *xử lý*; *Giai đoạn 1: chuẩn bị* becomes *Giai đoạn 1: chuẩn bị dữ liệu và mẫu báo cáo*. *Cập nhật sau đó* becomes *cập nhật sau mỗi đợt kiểm thử*. The only exception is *như sau:* right before a list.
+5. **Every sentence must make sense on its own.** Each sentence, heading, label and table cell must be clear from itself and the sentence before it. If the reader would ask *of what? for what? which one? where?*, it gets fixed, even if the wording came from the original. There are three ways to fix it: state its function, describe the thing fully, or point to where it is in brackets (*xem mục 6, cột Trợ lý AI*). Category nouns such as *tài liệu, danh sách, kết quả, dữ liệu* always need their qualifier (*chốt danh sách* → *chốt danh sách luồng*). The fix gets the same test, because *kiểm tra kết quả đếm* still leaves "counts of what?". In the final check, the skill lists the last phrase of every sentence, heading and cell and tests each one, instead of relying on a list of known bad words.
 
 When rules conflict, facts come first, then readability, then no repetition, then style. The skill will repeat a word rather than lose or blur a fact, and notes where it did so.
 
