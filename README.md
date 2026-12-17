@@ -99,7 +99,7 @@ It adds this line to `memory.md`, and uses it from then on:
 The skill is a folder that Claude Code and the Claude desktop app load from your skills directory.
 
 ```bash
-git clone https://github.com/<your-account>/humanizer-ux.git ~/.claude/skills/humanizer-ux
+git clone https://github.com/nganvu-1202/humanizer-ux.git ~/.claude/skills/humanizer-ux
 ```
 
 Start a new Claude session. The skill loads on its own when you ask for Vietnamese writing, editing, translation or a microcopy review. You can also call it by name: *"dùng humanizer-ux để…"*.
