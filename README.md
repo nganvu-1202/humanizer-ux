@@ -13,17 +13,9 @@ It speaks the language of UX/UI work. It knows which terms Vietnamese designers 
 
 Created by **Vũ Thái Ngân**.
 
-## Hard rules
+## Built-in rules
 
-Five rules apply to everything the skill writes, and they override its other guidance:
-
-1. **English terms get a Vietnamese meaning in brackets:** `prototype (bản mẫu)`.
-2. **No repeated words** in the same or the next sentence.
-3. **Pacing:** short sentences and clear punctuation, so the text reads easily and can't be misread.
-4. **A final check before any output:** all facts present and correct, no redundant words, and a back-translation against the original.
-5. **Every sentence makes sense on its own:** no vague endings, and every number has its unit.
-
-When rules conflict, facts come first.
+The skill follows a set of built-in writing rules on every task, and checks its own output against them before returning anything.
 
 ## It learns from your corrections
 
@@ -35,7 +27,7 @@ When the correction is about how a term is translated, it also updates the vocab
 
 Because the memory and the vocabulary list settle choices up front (how you translate a term, phrases you dislike), the skill often skips its longer reference guides, which saves tokens.
 
-It does not save one-off requests, content changes (new facts, names, numbers) or private details. Anything that would override a hard rule needs your approval first.
+It does not save one-off requests, content changes (new facts, names, numbers) or private details. Anything that would override a built-in rule needs your approval first.
 
 ## Example output
 
