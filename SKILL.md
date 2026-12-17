@@ -77,6 +77,7 @@ Bốn quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và
 - **Tính là "từ":** danh từ, động từ, tính từ, kể cả từ ghép (`tính năng`, `thiết kế`, `người dùng`, `đánh giá`). Hai từ ghép chỉ chung một tiếng (`tính năng` và `tính nhân văn`) không tính là lặp.
 - **Không tính:** hư từ và từ ngữ pháp (`và`, `của`, `là`, `các`, `những`, `được`, `đã`, `không`, `này`, `cho`, `với`, `trong`), số, tên riêng, chữ viết tắt (QR, OTP, UX).
 - **Sửa bằng cách đổi cấu trúc trước:** gộp hai vế, bỏ hẳn từ thứ hai vì người đọc đã hiểu, thay bằng `nó`, `đó`, `việc này`, hoặc tách ý sang câu không liền kề. Chỉ thay bằng từ đồng nghĩa khi cách khác không được.
+- **Áp dụng cả cho thuật ngữ** (`luồng`, `người dùng`, `thiết kế`): người dùng skill đã chọn giữ quy tắc chặt, không có ngoại lệ cho thuật ngữ. Ví dụ: `thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ luồng giữa chừng` lặp `luồng`; viết `bỏ dở giữa chừng`.
 - **Không thay thuật ngữ bằng từ đồng nghĩa.** Nếu `người dùng` phải xuất hiện ở hai câu liền nhau, viết lại câu để bỏ một lần; đừng đổi một lần thành `khách hàng` hay `người sử dụng`, vì đổi tên một khái niệm làm người đọc tưởng là hai thứ khác nhau.
 - **Không áp dụng cho:** trích dẫn nguyên văn (lời người dùng, điều khoản, nội dung pháp lý) và chữ trên giao diện khi lặp là để nhất quán (nút `Chuyển tiền` trên màn hình `Chuyển tiền`).
 - Trước khi trả kết quả, đọc lại từng cặp câu liền nhau, đánh dấu mọi từ xuất hiện hai lần, và sửa hết.
