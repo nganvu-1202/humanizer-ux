@@ -1,4 +1,4 @@
-# humanizer-ux
+# humanizer-ux-vi
 
 A Claude skill that writes, edits and translates **Vietnamese** so it sounds like a skilled UX designer wrote it, not a machine or a literal translation.
 
@@ -118,10 +118,10 @@ This correction is also what led to hard rule 4, the final wording check.
 The skill is a folder that Claude Code and the Claude desktop app load from your skills directory.
 
 ```bash
-git clone https://github.com/nganvu-1202/humanizer-ux.git ~/.claude/skills/humanizer-ux
+git clone https://github.com/nganvu-1202/humanizer-ux-vi.git ~/.claude/skills/humanizer-ux-vi
 ```
 
-Start a new Claude session. The skill loads on its own when you ask for Vietnamese writing, editing, translation or a microcopy review. You can also call it by name: *"dùng humanizer-ux để…"*.
+Start a new Claude session. The skill loads on its own when you ask for Vietnamese writing, editing, translation or a microcopy review. You can also call it by name: *"dùng humanizer-ux-vi để…"*.
 
 ## Files
 

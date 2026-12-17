@@ -1,4 +1,4 @@
-# Bộ nhớ của humanizer-ux
+# Bộ nhớ của humanizer-ux-vi
 
 Những gì người dùng skill đã sửa trên các bản viết trước, rút thành quy tắc để dùng lại. Đọc file này **trước mọi việc khác**. Mục nào ở đây đi ngược hướng dẫn chung trong `references/` thì theo mục ở đây; chỉ năm quy tắc bắt buộc trong `SKILL.md` đứng trên nó.
 

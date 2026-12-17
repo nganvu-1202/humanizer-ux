@@ -1,5 +1,5 @@
 ---
-name: humanizer-ux
+name: humanizer-ux-vi
 description: Viết, sửa và dịch sang tiếng Việt cho tự nhiên, rõ ràng, đúng giọng dân làm UX/UI. Dùng cho chữ trên giao diện (nút, lỗi, trạng thái trống, hộp thoại, ô nhập, OTP, push) và cả văn bản thường - slide, case study, portfolio, mô tả thiết kế, báo cáo nghiên cứu, email, tin nhắn, bài đăng. Dùng khi được nhờ "viết lại cho tự nhiên", "humanize", "cho bớt giống máy viết", "dịch sang tiếng Việt", "soát UX copy", "review microcopy", hoặc khi văn bản có thuật ngữ thiết kế như trải nghiệm người dùng, user flow, wireframe, pipeline. Cũng dùng khi người dùng skill sửa lại hoặc chê một bản viết mà skill này đã đưa trước đó, để ghi nhớ cách sửa. Không dùng để chỉ soát chính tả hay đoán văn bản có phải do AI viết.
 metadata:
   author: Vũ Thái Ngân
@@ -7,7 +7,7 @@ metadata:
   version: "2.0.0"
 ---
 
-# Humanizer UX
+# Humanizer UX VI
 
 Viết tiếng Việt như một người làm UX giỏi viết: rõ, cụ thể, đúng người đọc, và nói như người thật nói. Một câu tốt là câu người đọc hiểu ngay lần đầu, không phải đọc lại, và không nghe như dịch từ tiếng Anh hay như máy viết.
 
