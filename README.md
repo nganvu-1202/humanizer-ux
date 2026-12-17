@@ -7,7 +7,7 @@ It covers two kinds of writing:
 - **Interface text (microcopy):** buttons, error messages, empty states, confirmation dialogs, form labels and hints, OTP screens, push notifications. It has extra guidance for banking and e-wallet apps, where clear wording is a matter of trust.
 - **Everything else a designer writes:** slides, case studies, portfolio descriptions, research reports, work emails and messages, social posts, and English-to-Vietnamese translation.
 
-Its default style is **formal, yet easy to understand and concise**: standard business vocabulary, no colloquial constructions, no padding. It names who and what instead of hinting (*giảm thiểu số lượng khách hàng bỏ dở giữa chừng*, not *để ít ai bỏ dở hơn*). You can ask for a different tone at any time.
+Its default style is **formal, yet easy to understand and concise**: standard business vocabulary, no colloquial constructions, no padding. It names who and what instead of hinting (*giảm thiểu số lượng khách hàng bỏ luồng giữa chừng*, not *để ít ai bỏ dở hơn*). You can ask for a different tone at any time.
 
 It speaks the language of UX/UI work. It knows which terms Vietnamese designers say in Vietnamese (*thiết kế*, *trải nghiệm người dùng*, *nghiên cứu người dùng*) and which they keep in English (*user flow*, *wireframe*, *prototype*, *pipeline*).
 
@@ -18,7 +18,7 @@ Created by **Vũ Thái Ngân**.
 Four rules apply to every piece of writing the skill produces. They override all its other guidance.
 
 1. **Every English term gets its Vietnamese meaning in brackets, every time it appears:** `prototype (bản mẫu)`, `user flow (luồng người dùng)`. If a common Vietnamese word exists, the skill uses that instead. Names (Figma, VNPAY) and everyday abbreviations (QR, OTP, UX, UI) are exempt. Interface text uses Vietnamese only, because brackets would clutter the screen.
-2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing.
+2. **No repeated words** in the same sentence or the sentence next to it. The skill fixes repetition by restructuring the sentence, never by swapping a technical term for a synonym, since renaming a concept makes readers think it is a different thing. One exception: when a verb must name the noun it acts on (*bỏ luồng*, not just *bỏ*), that noun may repeat once. Only one sentence in the whole text may use this exception, and every later sentence follows the strict rule.
 3. **Pacing (nhấn nhá):** short sentences, with commas and full stops placed to guide the eye. The skill also checks every point where two words meet, because Vietnamese compounds so freely that neighbouring words can form an unintended meaning.
 4. **A final wording check before any output.** After writing, the skill rereads its draft as a checker, not as the writer. It matches every phrase of the source to a place in the output, so nothing gets dropped; multi-word terms such as *onboarding flow* must survive whole. It then reruns rules 1 to 3 and checks the memory file. For long texts, it hands this check to a separate agent that hasn't seen the drafting, when that tool is available.
 
@@ -52,10 +52,11 @@ It does not save one-off requests, content changes (new facts, names, numbers) o
 
 **Request:** *Dịch sang tiếng Việt: "We redesigned the onboarding flow to reduce drop-off. Early usability tests show users complete sign-up 40% faster."*
 
-> Chúng tôi đã thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ dở giữa chừng. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
+> Chúng tôi đã thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ luồng giữa chừng. Các buổi usability testing (kiểm thử khả năng sử dụng) đầu tiên cho thấy người dùng hoàn tất đăng ký nhanh hơn 40%.
 
 - Every phrase of the source is accounted for. "Onboarding flow" keeps both words: *luồng onboarding*, not just *onboarding*.
-- "Reduce drop-off" is translated by meaning, in a formal register that names who and what: *giảm thiểu số lượng khách hàng bỏ dở giữa chừng*.
+- "Reduce drop-off" is translated by meaning, in a formal register that names who and what: *giảm thiểu số lượng khách hàng bỏ luồng giữa chừng*.
+- *Luồng* appears twice in the first sentence. That is the one allowed exception to the no-repetition rule: *bỏ* needs to say what is being abandoned, and the second sentence repeats nothing.
 - The figure "40%" is kept exactly.
 
 ### Making stiff Vietnamese sound natural

@@ -77,10 +77,14 @@ Bốn quy tắc dưới đây áp dụng cho mọi bản sửa, bản dịch và
 - **Tính là "từ":** danh từ, động từ, tính từ, kể cả từ ghép (`tính năng`, `thiết kế`, `người dùng`, `đánh giá`). Hai từ ghép chỉ chung một tiếng (`tính năng` và `tính nhân văn`) không tính là lặp.
 - **Không tính:** hư từ và từ ngữ pháp (`và`, `của`, `là`, `các`, `những`, `được`, `đã`, `không`, `này`, `cho`, `với`, `trong`), số, tên riêng, chữ viết tắt (QR, OTP, UX).
 - **Sửa bằng cách đổi cấu trúc trước:** gộp hai vế, bỏ hẳn từ thứ hai vì người đọc đã hiểu, thay bằng `nó`, `đó`, `việc này`, hoặc tách ý sang câu không liền kề. Chỉ thay bằng từ đồng nghĩa khi cách khác không được.
-- **Áp dụng cả cho thuật ngữ** (`luồng`, `người dùng`, `thiết kế`): người dùng skill đã chọn giữ quy tắc chặt, không có ngoại lệ cho thuật ngữ. Ví dụ: `thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ luồng giữa chừng` lặp `luồng`; viết `bỏ dở giữa chừng`.
+- **Áp dụng cả cho thuật ngữ** (`luồng`, `người dùng`, `thiết kế`): không có ngoại lệ chỉ vì đó là thuật ngữ. Ngoại lệ duy nhất là mục dưới đây.
+- **Ngoại lệ: danh từ chịu tác động của hành động.** Khi một động từ cần nêu rõ danh từ mà nó tác động lên, và bỏ danh từ đó thì hành động trở nên mơ hồ hoặc sai nghĩa, danh từ ấy được lặp lại. Ví dụ: `thiết kế lại luồng onboarding (hướng dẫn ban đầu) để giảm thiểu số lượng khách hàng bỏ luồng giữa chừng`. Viết `bỏ giữa chừng` thì không rõ bỏ cái gì, nên `luồng` được lặp. Ngoại lệ có ba giới hạn:
+  1. Từ đó xuất hiện **tối đa hai lần** (lặp một lần).
+  2. **Chỉ một câu trong cả văn bản** được dùng ngoại lệ này. Câu nào đã lặp từ theo ngoại lệ thì mọi câu sau đó tuân thủ quy tắc chặt, không lặp thêm từ nào.
+  3. Nếu viết lại câu mà vẫn rõ nghĩa, tự nhiên và không phải đổi thuật ngữ, ưu tiên viết lại; chỉ dùng ngoại lệ khi viết lại làm câu kém rõ hoặc gượng.
 - **Không thay thuật ngữ bằng từ đồng nghĩa.** Nếu `người dùng` phải xuất hiện ở hai câu liền nhau, viết lại câu để bỏ một lần; đừng đổi một lần thành `khách hàng` hay `người sử dụng`, vì đổi tên một khái niệm làm người đọc tưởng là hai thứ khác nhau.
 - **Không áp dụng cho:** trích dẫn nguyên văn (lời người dùng, điều khoản, nội dung pháp lý) và chữ trên giao diện khi lặp là để nhất quán (nút `Chuyển tiền` trên màn hình `Chuyển tiền`).
-- Trước khi trả kết quả, đọc lại từng cặp câu liền nhau, đánh dấu mọi từ xuất hiện hai lần, và sửa hết.
+- Trước khi trả kết quả, đọc lại từng cặp câu liền nhau, đánh dấu mọi từ xuất hiện hai lần, và sửa hết, trừ đúng một chỗ dùng ngoại lệ danh từ chịu tác động.
 
 ### 3. Nhấn nhá: ngắt câu cho dễ đọc và không bị hiểu sai
 
